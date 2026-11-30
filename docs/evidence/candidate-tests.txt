@@ -1,0 +1,61 @@
+
+> merenda-sem-desperdicio@2.1.0 test
+> node --test tests/*.test.js
+
+✔ cenário demonstrativo: refeições, lotes e embalagens conferidos manualmente (13.342342ms)
+✔ FEFO: lote mais próximo vence primeiro, vencidos nunca são usados (0.334181ms)
+✔ data de vencimento igual ao preparo é utilizável, data anterior não (0.279269ms)
+✔ presença confirmada substitui estimativa e margem (0.263926ms)
+✔ zero presença confirmada implica zero compras e zero preparo (0.288252ms)
+✔ margem nunca ultrapassa matrículas (0.213871ms)
+✔ sem estoque compra necessidade arredondada; estoque abundante zera compra (0.367842ms)
+✔ rejeita importações malformadas, números negativos, infinitos e dias impossíveis (0.824267ms)
+✔ CSV usa separador brasileiro e neutraliza fórmulas (0.709284ms)
+✔ arredondamento não compra embalagem extra por ruído decimal (0.370045ms)
+✔ restaurar plano JSON preserva o resultado (0.518367ms)
+✔ conservação de massa em 100 cenários determinísticos (4.339909ms)
+✔ margem de 10% sobre média 100 não cria refeição extra por ruído decimal (0.261963ms)
+✔ CSV usa vírgula decimal para planilhas pt-BR (0.27337ms)
+✔ instrução FEFO preserva identificação do lote original após ordenar (0.224807ms)
+✔ semana demonstrativa: comparação justa e resultados conferidos (16.530404ms)
+✔ inventário insuficiente: compra apenas embalagens inteiras e atende toda a demanda (0.748272ms)
+✔ inventário abundante válido: nenhuma compra (0.609865ms)
+✔ lotes vencidos nunca usados nem contados como perdas evitadas (1.021823ms)
+✔ caducidade entre dias e fim de semana exclui saldo nos serviços seguintes (0.494832ms)
+✔ estoque compartilhado: consumo total não duplica quantidade inicial (0.43333ms)
+✔ saldo da compra é reaproveitado em dias seguintes (0.451738ms)
+✔ validade das compras é respeitada inclusive validade zero (0.530987ms)
+✔ presença variável e zero confirmado substituem previsão (0.778298ms)
+✔ calendário ignora sábados e domingos (0.354322ms)
+✔ rejeita datas inválidas, ids duplicados, presença acima de matrículas e embalagens zero (2.088202ms)
+✔ exportação CSV contém ambos cenários, vírgula decimal e neutraliza fórmulas (1.795563ms)
+✔ exportação e recuperação JSON preservam cálculo; malformados não passam (2.941031ms)
+✔ regressão da revisão 1: primeiro dia corresponde ao cálculo diário com mesmas entradas (1.391466ms)
+✔ demonstrar diferença para somar cinco planos isolados sem baixa de estoque (0.643515ms)
+✔ 300 cenários adversos determinísticos conservam quantidades e respeitam validade (89.158968ms)
+✔ P0 horizonte pós-sexta: lote vence 2026-12-04 (0.718207ms)
+✔ P0 horizonte pós-sexta: lote vence 2026-12-05 (0.400501ms)
+✔ P0 horizonte pós-sexta: lote vence 2026-12-06 (0.353019ms)
+✔ P0 horizonte pós-sexta: lote vence 2026-12-07 (0.320791ms)
+✔ P0 horizonte pós-sexta: lote vence 2026-12-08 (0.366499ms)
+✔ P0 sobra da compra de sexta: validade +0 dias (0.375643ms)
+✔ P0 sobra da compra de sexta: validade +1 dias (0.315924ms)
+✔ P0 sobra da compra de sexta: validade +2 dias (0.313129ms)
+✔ P0 sobra da compra de sexta: validade +3 dias (0.163786ms)
+✔ P0 tolerância zera ruído, preserva sinal e diferenças significativas (0.088813ms)
+✔ P0 moeda não mostra zero negativo e mantém centavos reais (6.504926ms)
+✔ P0 FIFO igual a FEFO quando entrada segue validade (0.522083ms)
+✔ ações: empate com excedente corresponde ao saldo FEFO sem mutação (1.399069ms)
+✔ ações: saldo de compra e fim de semana conservam origem e último serviço (0.242484ms)
+✔ ações: vencidos anteriores excluídos; zero demanda não inventa serviço útil (0.301993ms)
+✔ ações: lote comprado após último serviço com demanda não ganha data anterior (0.154822ms)
+✔ ações: exemplo favorável não gera ações residuais; igualdade de quantidades (0.338788ms)
+✔ interface: confirmação zero tem rótulo confirmado; vazio é estimativa (0.261953ms)
+ℹ tests 49
+ℹ suites 0
+ℹ pass 49
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 218.835096

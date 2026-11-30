@@ -134,3 +134,16 @@ export function exampleWeek(){
     {id:'cenoura',name:'Cenoura',grams:40,price:5,pack:1,purchaseShelfDays:5,lots:[{id:'C1',kg:20,expiry:'2026-12-10'},{id:'C2',kg:10,expiry:dates[1]}]}
   ]};
 }
+
+// Read-only interpretation of the FEFO ledger: never reallocates food or changes portions.
+export function residualActions(plan){
+  return plan.items.flatMap(item=>item.lots.filter(l=>l.expired>1e-7&&l.expiry>=plan.days[0].date).map(l=>{
+    const availableFrom=l.source==='purchase'?item.purchases.find(p=>p.lotId===l.id).date:plan.days[0].date;
+    const lastService=plan.days.filter(d=>d.meals>0&&d.date>=availableFrom&&d.date<=l.expiry).at(-1)?.date??null;
+    return {itemId:item.id,ingredient:item.name,lotId:l.id,source:l.source,residualKg:l.expired,expiry:l.expiry,availableFrom,lastService,
+      suggestion:l.source==='purchase'?'Revisar a quantidade/embalagem da compra prevista e a disponibilidade com o responsável, sem reduzir o atendimento planejado.':'Conferir o saldo físico e avisar o responsável escolar antes da validade para avaliar uma destinação permitida pelas regras locais.',
+      safety:lastService?'Qualquer aproveitamento depende da aprovação do responsável e das condições de conservação. Não usar após a validade; não alterar cardápio ou porções automaticamente.':'Não há serviço com demanda dentro da validade neste plano. Solicitar orientação ao responsável; não sugerir consumo após o vencimento.'};
+  }));
+}
+export const attendanceLabel=confirmed=>confirmed!==null?'presença confirmada':'estimativa a confirmar';
+export function exampleWeekTie(){const s=exampleWeek();s.items.find(i=>i.id==='abobora').lots.find(l=>l.id==='B2').kg=40;s.items.forEach(i=>i.lots.sort((a,b)=>a.expiry.localeCompare(b.expiry)));return s;}

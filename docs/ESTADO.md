@@ -1,3 +1,11 @@
+# Candidata residual — em fechamento
+
+Ramo candidate/residual-actions, 49/49 PASS; ações residuais e exemplo de empate. R1 continua oficialmente recebida. Não reenviar sem autorização. R2 corrigida preservada: tag r2-corrected-43pass-20261130, commit 948cf3a234cb72f5dac9b808897bb78843acf0fb, backup SHA-256 0373f7695fc46051b19d00d94f910464366d895e004c430f3787a340bc7bc0cf.
+
+Registro mestre de publicação, recuperação, hash e próximo passo: repositório privado megalab-omega-core, docs/hack-brasil/HANDOFF_20261130.md.
+
+## Estado anterior preservado
+
 # Estado atual — correções P0 publicadas em 30/11/2026
 
 Responsável: Codex. R1 oficialmente recebida e recuperável; R2 NÃO reenviada. Aguardar autorização final do titular.

@@ -1,4 +1,4 @@
-# Formulário R2 — preparado; NÃO reenviado
+# Formulário da candidata — preparado; NÃO reenviado
 
 A revisão 1 foi recebida: «enviada · revisão 1», conforme captura do titular. Não substituir sem nova autorização. Campos conhecidos pelas capturas: nome, resumo, descrição, trilha, repositório público, demo, vídeo e dois aceites. Limites de caracteres devem ser conferidos no painel autenticado.
 
@@ -15,7 +15,12 @@ Compara a ordem de entrada (FIFO) com prioridade por validade (FEFO), mantendo a
 
 No exemplo sintético, ambos os cenários atendem 1.045 refeições: FIFO projeta 41 kg de perdas e R$464 de compras; FEFO projeta 0 kg e R$263. Os 3 kg já vencidos ficam fora da redução. O exemplo é didático e favorável ao FEFO: os lotes próximos a vencer estão cadastrados depois dos de maior validade. Se a ordem de entrada coincide com a validade, os métodos podem empatar. São resultados de simulação, não economia realizada ou impacto medido em escolas. A diferença pode ser zero ou desfavorável em outros cenários.
 
-Aplicação original desenvolvida em 30/11/2026 com assistência de IA, sem reutilizar código privado anterior ao evento. Funciona sem cadastro, dados pessoais de alunos, APIs pagas ou dependências de produção. Inclui 43 testes aprovados, conservação por lote/dia e 300 cenários adversariais semanais; o vídeo mostra execução contínua real. O modo diário anterior permanece recuperável.
+
+A candidata acrescenta ações de revisão derivadas das perdas do próprio motor: ingrediente, lote, quantidade residual, validade e último serviço com demanda dentro da validade. Não modifica estoque, cardápio ou porções. Compras projetadas recebem orientação para revisar embalagem/quantidade; lotes existentes exigem conferência e decisão do responsável. Não autoriza uso após validade.
+
+No segundo exemplo sintético, a ordem de entrada acompanha a validade e B2 contém 40 kg: FIFO e FEFO empatam em 5,68 kg de perda projetada e R$231 de compras, para as mesmas 1.045 refeições. A ação identifica B2/abóbora, 5,68 kg, validade e último serviço em 02/12/2026. Ordenar lotes não cria demanda para consumir um excedente. Cada comparação mantém os mesmos dados entre políticas; os dois exemplos têm estoques distintos.
+
+Aplicação original desenvolvida em 30/11/2026 com assistência de IA, sem reutilizar código privado anterior ao evento. Funciona sem cadastro, dados pessoais de alunos, APIs pagas ou dependências de produção. Inclui 49 testes aprovados, conservação por lote/dia e 300 cenários adversariais semanais; o vídeo mostra execução contínua real. O modo diário anterior permanece recuperável.
 
 Limites: um cardápio-base na semana, previsão simples não calibrada e compras disponíveis no dia da necessidade. Não substitui nutricionista, inspeção de alimentos ou registro do consumo real. Próximo passo: piloto autorizado medindo compras, consumo e perdas, sem alegar resultados ainda não demonstrados.
 
@@ -23,7 +28,7 @@ Limites: um cardápio-base na semana, previsão simples não calibrada e compras
 Meio ambiente & economia verde
 
 ## Repositório público
-https://github.com/xmjunior/merenda-sem-desperdicio/tree/revision2/weekly-planner
+https://github.com/xmjunior/merenda-sem-desperdicio
 
 ## Demo
 https://merenda-sem-desperdicio-megalab.marioabi2004.chatgpt.site/

@@ -1,0 +1,22 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1166
+PlayResY: 820
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,DejaVu Sans,23,&H00FFFFFF,&H00FFFFFF,&H0016382C,&H0016382C,0,0,0,0,100,100,0,0,1,0,0,2,15,15,24,1
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:00.00,Default,,0,0,0,,Merenda Sem Desperdício · demonstração com dados sintéticos
+Dialogue: 0,0:00:00.00,0:00:08.00,Default,,0,0,0,,Prevenir perdas na merenda escolar. Dados sintéticos; não são resultados de um piloto.
+Dialogue: 0,0:00:08.00,0:00:16.23,Default,,0,0,0,,Cinco dias e um só estoque: presença estimada ou confirmada.
+Dialogue: 0,0:00:16.23,0:00:24.67,Default,,0,0,0,,Cada retirada tem lote e validade. O estoque não é contado duas vezes.
+Dialogue: 0,0:00:24.67,0:00:33.15,Default,,0,0,0,,Lotes próximos a vencer exigem atenção. Os já vencidos ficam excluídos.
+Dialogue: 0,0:00:33.15,0:00:40.57,Default,,0,0,0,,Exemplo favorável: lotes urgentes entraram depois dos de validade longa.
+Dialogue: 0,0:00:40.57,0:00:49.02,Default,,0,0,0,,Mesma demanda e restrições: FEFO reduz a perda projetada de 41 para 0 kg.
+Dialogue: 0,0:00:49.02,0:00:56.43,Default,,0,0,0,,Segundo cenário: entrada segue validade, mas há excedente de abóbora.
+Dialogue: 0,0:00:56.43,0:01:04.88,Default,,0,0,0,,FIFO e FEFO empatam. Trocar a ordem não resolve a falta de demanda.
+Dialogue: 0,0:01:04.88,0:01:14.31,Default,,0,0,0,,Revisar 5,68 kg do lote B2. Último serviço aproveitável: 2 de dezembro.
+Dialogue: 0,0:01:14.31,0:01:21.31,Default,,0,0,0,,Conferir saldo e avisar o responsável. Sem alterar cardápio; nunca usar vencidos.
+Dialogue: 0,0:01:21.31,0:01:27.73,Default,,0,0,0,,O plano diário detalha retiradas, compras em embalagens e saldo.
+Dialogue: 0,0:01:27.73,0:01:34.25,Default,,0,0,0,,Exporte os dois cenários para conferir. Impacto real exige medição em campo.

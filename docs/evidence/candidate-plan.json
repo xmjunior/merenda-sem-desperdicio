@@ -1,0 +1,139 @@
+{
+  "schemaVersion": 2,
+  "students": 240,
+  "buffer": 10,
+  "days": [
+    {
+      "date": "2026-12-01",
+      "history": [
+        180,
+        190,
+        200
+      ],
+      "confirmed": null
+    },
+    {
+      "date": "2026-12-02",
+      "history": [
+        190,
+        200,
+        210
+      ],
+      "confirmed": null
+    },
+    {
+      "date": "2026-12-03",
+      "history": [
+        170,
+        180,
+        190
+      ],
+      "confirmed": null
+    },
+    {
+      "date": "2026-12-04",
+      "history": [
+        200,
+        210,
+        220
+      ],
+      "confirmed": null
+    },
+    {
+      "date": "2026-12-07",
+      "history": [
+        160,
+        170,
+        180
+      ],
+      "confirmed": null
+    }
+  ],
+  "items": [
+    {
+      "id": "arroz",
+      "name": "Arroz",
+      "grams": 60,
+      "price": 6,
+      "pack": 5,
+      "purchaseShelfDays": 30,
+      "lots": [
+        {
+          "id": "A2",
+          "kg": 12,
+          "expiry": "2026-12-03"
+        },
+        {
+          "id": "A1",
+          "kg": 55,
+          "expiry": "2026-12-30"
+        }
+      ]
+    },
+    {
+      "id": "feijao",
+      "name": "Feijão",
+      "grams": 40,
+      "price": 9,
+      "pack": 1,
+      "purchaseShelfDays": 30,
+      "lots": [
+        {
+          "id": "F2",
+          "kg": 3,
+          "expiry": "2026-12-01"
+        },
+        {
+          "id": "F1",
+          "kg": 20,
+          "expiry": "2026-12-30"
+        }
+      ]
+    },
+    {
+      "id": "abobora",
+      "name": "Abóbora",
+      "grams": 80,
+      "price": 4,
+      "pack": 1,
+      "purchaseShelfDays": 3,
+      "lots": [
+        {
+          "id": "B3",
+          "kg": 3,
+          "expiry": "2026-11-29"
+        },
+        {
+          "id": "B2",
+          "kg": 40,
+          "expiry": "2026-12-02"
+        },
+        {
+          "id": "B1",
+          "kg": 60,
+          "expiry": "2026-12-10"
+        }
+      ]
+    },
+    {
+      "id": "cenoura",
+      "name": "Cenoura",
+      "grams": 40,
+      "price": 5,
+      "pack": 1,
+      "purchaseShelfDays": 5,
+      "lots": [
+        {
+          "id": "C2",
+          "kg": 10,
+          "expiry": "2026-12-02"
+        },
+        {
+          "id": "C1",
+          "kg": 20,
+          "expiry": "2026-12-10"
+        }
+      ]
+    }
+  ]
+}
