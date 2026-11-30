@@ -47,6 +47,8 @@ A estimativa não garante atendimento da demanda. A interface pede confirmação
 
 ## Arquitetura e privacidade
 
+A lista detalha quanto separar de cada lote e sua validade. O CSV usa vírgula decimal para pt-BR.
+
 `engine.js`: funções puras, validação, cálculo e CSV. `app.js`: interface, armazenamento e importação/exportação. `sw.js`: cache essencial offline. HTML/CSS originais, sem rastreadores, bibliotecas externas, fontes remotas ou requisições a modelos. Nenhum dado de aluno é necessário. O plano só é salvo em `localStorage` por ação do usuário; backup JSON é portátil e validado na importação. Nomes editáveis são escapados no HTML e neutralizados como fórmulas no CSV.
 
 Limites intencionais do MVP: um dia e um cardápio por plano; sem sincronização multiusuário; sem integração com compras públicas; sem débito automático de lotes após o preparo. A operação real exige registrar consumo e perdas para medir impacto. Hipótese de negócio: prestação de implantação e acompanhamento para redes escolares, preservando um núcleo gratuito; **não há receita nem clientes validados**.
@@ -61,6 +63,12 @@ Fonte: https://hackbrasil.com/regulamento, cópia consultada em `docs/evidence/r
 
 ## Evidências
 
-`npm test`: 12 testes, incluindo 100 cenários determinísticos de conservação de quantidades. O fluxo real no navegador verificou recálculo, zero presença, bloqueio de presença acima das matrículas, persistência após recarga e exportações CSV/JSON. Consulte `docs/evidence/VALIDACAO.md`.
+`npm test`: 15 testes, incluindo 100 cenários determinísticos de conservação de quantidades. O fluxo real no navegador verificou recálculo, zero presença, bloqueio de presença acima das matrículas, persistência após recarga e exportações CSV/JSON. Consulte `docs/evidence/VALIDACAO.md`.
 
 Licença MIT. Vídeo: percurso guiado com capturas reais da demo funcionando, legendas em português e 84 segundos, sem áudio. Não é uma gravação contínua.
+
+## Revisão independente — versão 1.1
+
+Auditoria acotada por um segundo agente, com correções reproduzíveis: ruído de ponto flutuante na previsão, decimais do CSV, orientação por lote na lista de preparo e materiais do vídeo recuperáveis. Testes: 15 aprovados. Não é certificação oficial, auditoria de segurança completa nem validação de impacto. O vídeo permanece um percurso de capturas, uma limitação de comunicação reconhecida.
+
+Para regenerar o vídeo: `python docs/create_video.py` (FFmpeg com libx264/drawtext e fonte DejaVu Sans). As capturas estão em `docs/video-captures`; saídas intermediárias vão para uma pasta temporária.

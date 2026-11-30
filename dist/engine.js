@@ -21,12 +21,14 @@ export function validate(s) {
 export function plan(s){
   const errors=validate(s);if(errors.length)throw new Error(errors.join(' '));
   const average=s.attendance.reduce((a,b)=>a+b,0)/s.attendance.length;
-  const forecast=Math.min(s.students,Math.ceil(average*(1+s.buffer/100)));
+  const projected=s.attendance.reduce((a,b)=>a+b,0)*(100+s.buffer)/(s.attendance.length*100);
+  // Remove apenas ruído numérico junto de inteiros, preservando o arredondamento para cima.
+  const forecast=Math.min(s.students,Math.ceil(projected-4*Number.EPSILON*Math.max(1,projected)));
   const meals=s.confirmed===null?forecast:s.confirmed;
   const items=s.items.map(i=>{
     const required=meals*i.grams/1000;
     let remaining=required, used=0, expired=0;
-    const lots=[...i.lots].sort((a,b)=>a.expiry.localeCompare(b.expiry)).map(l=>{
+    const lots=i.lots.map((l,index)=>({...l,lotNumber:index+1})).sort((a,b)=>a.expiry.localeCompare(b.expiry)).map(l=>{
       const valid=l.expiry>=s.date;
       const take=valid?Math.min(remaining,l.kg):0;
       if(valid){remaining=Math.max(0,remaining-take);used+=take;}else expired+=l.kg;
@@ -50,8 +52,9 @@ export const example=()=>({version:1,date:'2026-12-01',students:240,buffer:10,co
   {name:'Cenoura',grams:40,price:5,pack:1,lots:[{kg:3,expiry:'2026-12-03'}]}
 ]});
 export function csv(s,p){
+ const decimal=(v,digits)=>v.toFixed(digits).replace('.',',');
  const cell=v=>'"'+String(v).replaceAll('"','""')+'"';
- const rows=[['Data','Ingrediente','Preparo (kg)','Estoque utilizado (kg)','Lotes vencidos (kg)','Embalagens','Compra (kg)','Custo estimado (R$)'],...p.items.map(i=>[s.date,i.name,i.required.toFixed(3),i.used.toFixed(3),i.expired.toFixed(3),i.packages,i.buy.toFixed(3),i.cost.toFixed(2)])];
+ const rows=[['Data','Ingrediente','Preparo (kg)','Estoque utilizado (kg)','Lotes vencidos (kg)','Embalagens','Compra (kg)','Custo estimado (R$)'],...p.items.map(i=>[s.date,i.name,decimal(i.required,3),decimal(i.used,3),decimal(i.expired,3),i.packages,decimal(i.buy,3),decimal(i.cost,2)])];
  // Neutraliza fórmulas de planilhas quando o nome é fornecido pelo usuário.
  return '\ufeff'+rows.map(r=>r.map(v=>cell(/^[=+@\-\t\r]/.test(String(v))?"'"+v:v)).join(';')).join('\r\n');
 }

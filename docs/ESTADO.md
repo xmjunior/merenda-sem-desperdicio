@@ -25,3 +25,7 @@ Registro central de recuperação: xmjunior/megalab-omega-core, branch handoff/h
 ## Repositório concursante criado
 
 Titular confirmou a criação; API GitHub verificou `xmjunior/merenda-sem-desperdicio`, público, não fork, criado em 30/11/2026 às 09:50:15 UTC (06:50:15 BRT), vazio e com permissão de escrita. O bloqueio de criação está resolvido. Upload e verificação pelo executor em andamento; inscrição final ainda não enviada.
+
+## Versão 1.1 — revisão solicitada pelo titular
+
+Subida pública da versão anterior confirmada e clone com SHA-256 íntegro. Auditoria independente resultou em correções de previsão, CSV e instruções FEFO, além de fontes do vídeo versionadas. 15 testes aprovados. Atualização de publicação em execução; envio oficial ainda NÃO realizado.

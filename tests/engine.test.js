@@ -11,3 +11,8 @@ test('CSV usa separador brasileiro e neutraliza fórmulas',()=>{const s=example(
 test('arredondamento não compra embalagem extra por ruído decimal',()=>{const s=example();s.confirmed=100;s.items=[{name:'Teste',grams:3,price:1,pack:0.1,lots:[]}];assert.equal(plan(s).items[0].packages,3);});
 test('restaurar plano JSON preserva o resultado',()=>{const s=example();assert.deepEqual(plan(JSON.parse(JSON.stringify(s))),plan(s));});
 test('conservação de massa em 100 cenários determinísticos',()=>{for(let n=0;n<100;n++){const s=example();s.confirmed=n*2;const p=plan(s);for(const i of p.items){assert.ok(i.used<=i.required+1e-8);assert.ok(Math.abs(i.used+i.buy-i.required-i.surplus)<1e-8);assert.ok(i.surplus<i.pack+1e-8);assert.ok(i.cost>=0);}}});
+
+test('margem de 10% sobre média 100 não cria refeição extra por ruído decimal',()=>{const s=example();s.attendance=[100,100,100];s.buffer=10;assert.equal(plan(s).forecast,110);s.attendance=[101,101,101];assert.equal(plan(s).forecast,112);});
+test('CSV usa vírgula decimal para planilhas pt-BR',()=>{const s=example();const text=csv(s,plan(s));assert.ok(text.includes('"12,720"'));assert.ok(text.includes('"30,00"'));assert.ok(!text.includes('"12.720"'));});
+
+test('instrução FEFO preserva identificação do lote original após ordenar',()=>{const s=example();s.confirmed=50;const lots=plan(s).items[0].lots;assert.equal(lots[0].lotNumber,2);assert.equal(lots[0].used,2);assert.equal(lots[1].lotNumber,1);assert.equal(lots[1].used,1);});

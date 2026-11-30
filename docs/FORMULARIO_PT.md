@@ -15,7 +15,7 @@ O usuário informa registros agregados de presença, margem, porções definidas
 
 Na demonstração sintética, 240 matrículas e média de 192 refeições, com margem de 10%, resultam em 212 refeições estimadas. O plano utiliza 23 kg de estoque, exclui 3 kg vencidos e calcula R$149 de compras, contra R$310 para comprar todos os ingredientes para as matrículas sem considerar estoque. Essa diferença é potencial de compra entre cenários, não economia realizada nem impacto medido. Ao confirmar 230 pessoas, o plano recalcula a compra para R$171.
 
-O MVP funciona no navegador sem cadastro, APIs pagas ou dependências de produção. Foi desenvolvido originalmente em 30/11/2026 com assistência de IA. Inclui testes automatizados e validação do fluxo no navegador. Não reutiliza código privado anterior ao evento. Seu escopo é um dia e um cardápio por plano; não substitui o nutricionista nem a inspeção dos alimentos. O próximo passo de validação é um piloto autorizado que compare compras, consumo e perdas registradas, sem atribuir ao produto resultados ainda não medidos.
+O MVP funciona no navegador sem cadastro, APIs pagas ou dependências de produção. Foi desenvolvido originalmente em 30/11/2026 com assistência de IA. Inclui 15 testes automatizados aprovados e validação do fluxo no navegador. Não reutiliza código privado anterior ao evento. Seu escopo é um dia e um cardápio por plano; não substitui o nutricionista nem a inspeção dos alimentos. O próximo passo de validação é um piloto autorizado que compare compras, consumo e perdas registradas, sem atribuir ao produto resultados ainda não medidos.
 
 ## Trilha
 Meio ambiente & economia verde
