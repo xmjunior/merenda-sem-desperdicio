@@ -1,31 +1,11 @@
-# Registro operacional — Hack Brasil 2026
+# Registro de entrega — 30/11/2026
 
-Responsável código/demo: Codex. Coordenação: Ana. Versão: 1.0.0. Prazo: 30/11/2026 23h59 BRT.
+Responsável: Codex. Prazo: 30/11/2026 23:59 BRT. Custo adicional: zero.
 
-- Código original: implementado; 12 testes locais aprovados e fluxo no navegador validado.
-- Vídeo: 84 segundos, publicado e reproduzido no navegador sem login.
-- Site: criado em Sites; ID appgprj_6b0d446326e88191b011f6236064ccef; publicado com sucesso; acesso público autorizado pelo titular e verificado no navegador.
-- GitHub público: bloqueado. `gh repo create` retornou `Resource not accessible by integration (createRepository)`. Não existe confirmação de criação do repositório pretendido.
-- Formulário: textos em português preparados. Titular autenticou o navegador integrado do Codex; ferramenta de controle disponível acessa somente outro navegador (cloud). Não afirmar controle da sessão do titular.
-- Envio: NÃO REALIZADO. Exige autorização final expressa do titular.
-- Próxima ação: publicar demo/vídeo, resolver criação do repo público, conferir campos autenticados, pedir autorização final e verificar recibo.
+R1: recebida oficialmente, «enviada · revisão 1», conforme captura do titular. Commit 33ba3dc71a356d11955f04eeabf94d329b204d89; tag hackbrasil-revisao-1; ZIP recuperado do repositório privado central com SHA-256 b1484123a1ae3911e1b3e265fad0267efe693d784f5a7d2cb1f2b65a48fd223b. Aplicativo diário preservado em dist/revisao-1. O service worker da cópia tem namespace isolado; a tag conserva o original exato.
 
-Registro central de recuperação: xmjunior/megalab-omega-core, branch handoff/hack-brasil-20261130, docs/hack-brasil/HANDOFF_20261130.md. Esse repositório privado é arquivo de evidências, não repositório concursante.
+R2: código na rama remota revision2/weekly-planner. Motor e vídeo finalizados; 31 testes aprovados. Publicação pública em fechamento; consultar o registro mestre privado docs/hack-brasil/HANDOFF_20261130.md no repo megalab-omega-core, ramo handoff/hack-brasil-20261130, para commit publicado, verificação e SHA do pacote recuperado.
 
-## Hito verificado — 30/11/2026 06h47 BRT
+NÃO houve reenvio R2. O titular autorizou demo, vídeo e respaldo, mas reservou autorização final da candidatura. Textos em docs/FORMULARIO_PT.md. Próxima ação: verificar publicação e campos oficiais; solicitar autorização somente após gates PASS. Não confundir publicação de recursos com recebimento oficial.
 
-- Demo: https://merenda-sem-desperdicio-megalab.marioabi2004.chatgpt.site/
-- Vídeo: https://merenda-sem-desperdicio-megalab.marioabi2004.chatgpt.site/video
-- Versão publicada Sites: 1. Commit: da00b0f74ba71f2e9d1a11811d9c1f621c337179.
-- Código recuperado por clone independente do repositório persistente de Sites; SHA-256 de motor, interface e vídeo idênticos.
-- Publicação pública inicialmente recusada pela revisão automática; titular deu autorização específica; operação concluída.
-- Teste HTTP por Python recebeu 403; verificação real no navegador público carregou e executou demo e vídeo sem login. Não interpretar 403 de cliente automatizado como indisponibilidade geral.
-- Sem apresentação nem recibo oficial. Bloqueios restantes: criação do GitHub público e controle do painel autenticado no navegador integrado.
-
-## Repositório concursante criado
-
-Titular confirmou a criação; API GitHub verificou `xmjunior/merenda-sem-desperdicio`, público, não fork, criado em 30/11/2026 às 09:50:15 UTC (06:50:15 BRT), vazio e com permissão de escrita. O bloqueio de criação está resolvido. Upload e verificação pelo executor em andamento; inscrição final ainda não enviada.
-
-## Versão 1.1 — revisão solicitada pelo titular
-
-Subida pública da versão anterior confirmada e clone com SHA-256 íntegro. Auditoria independente resultou em correções de previsão, CSV e instruções FEFO, além de fontes do vídeo versionadas. 15 testes aprovados. Atualização de publicação em execução; envio oficial ainda NÃO realizado.
+Restauração: recuperar tag hackbrasil-revisao-1 para código e usar a versão Sites anterior salva (versão 2 da plataforma, produto R1). Preservar o repositório público até 15/12 e congelar a entrega no prazo regulamentar.

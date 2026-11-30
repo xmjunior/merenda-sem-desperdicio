@@ -1,0 +1,43 @@
+
+> merenda-sem-desperdicio@2.0.0 test
+> node --test tests/*.test.js
+
+✔ cenário demonstrativo: refeições, lotes e embalagens conferidos manualmente (9.875882ms)
+✔ FEFO: lote mais próximo vence primeiro, vencidos nunca são usados (0.246139ms)
+✔ data de vencimento igual ao preparo é utilizável, data anterior não (0.200421ms)
+✔ presença confirmada substitui estimativa e margem (0.183625ms)
+✔ zero presença confirmada implica zero compras e zero preparo (0.21322ms)
+✔ margem nunca ultrapassa matrículas (0.137466ms)
+✔ sem estoque compra necessidade arredondada; estoque abundante zera compra (0.236385ms)
+✔ rejeita importações malformadas, números negativos, infinitos e dias impossíveis (0.716605ms)
+✔ CSV usa separador brasileiro e neutraliza fórmulas (0.715613ms)
+✔ arredondamento não compra embalagem extra por ruído decimal (0.25366ms)
+✔ restaurar plano JSON preserva o resultado (0.538148ms)
+✔ conservação de massa em 100 cenários determinísticos (3.558096ms)
+✔ margem de 10% sobre média 100 não cria refeição extra por ruído decimal (0.592389ms)
+✔ CSV usa vírgula decimal para planilhas pt-BR (0.201282ms)
+✔ instrução FEFO preserva identificação do lote original após ordenar (0.158087ms)
+✔ semana demonstrativa: comparação justa e resultados conferidos (10.414209ms)
+✔ inventário insuficiente: compra apenas embalagens inteiras e atende toda a demanda (1.635433ms)
+✔ inventário abundante válido: nenhuma compra (0.376074ms)
+✔ lotes vencidos nunca usados nem contados como perdas evitadas (0.986469ms)
+✔ caducidade entre dias e fim de semana exclui saldo nos serviços seguintes (0.44697ms)
+✔ estoque compartilhado: consumo total não duplica quantidade inicial (0.424957ms)
+✔ saldo da compra é reaproveitado em dias seguintes (0.419769ms)
+✔ validade das compras é respeitada inclusive validade zero (0.509013ms)
+✔ presença variável e zero confirmado substituem previsão (0.625358ms)
+✔ calendário ignora sábados e domingos (0.240811ms)
+✔ rejeita datas inválidas, ids duplicados, presença acima de matrículas e embalagens zero (4.406544ms)
+✔ exportação CSV contém ambos cenários, vírgula decimal e neutraliza fórmulas (1.123726ms)
+✔ exportação e recuperação JSON preservam cálculo; malformados não passam (2.061742ms)
+✔ regressão da revisão 1: primeiro dia corresponde ao cálculo diário com mesmas entradas (0.876906ms)
+✔ demonstrar diferença para somar cinco planos isolados sem baixa de estoque (0.5133ms)
+✔ 300 cenários adversos determinísticos conservam quantidades e respeitam validade (89.042267ms)
+ℹ tests 31
+ℹ suites 0
+ℹ pass 31
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 183.915058

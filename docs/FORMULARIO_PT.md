@@ -1,34 +1,35 @@
-# Conteúdo da candidatura — português
+# Formulário R2 — preparado; NÃO reenviado
 
-Estado: textos preparados, ainda não enviados. Limites e campos do formulário autenticado ainda não inspecionados.
+A revisão 1 foi recebida: «enviada · revisão 1», conforme captura do titular. Não substituir sem nova autorização. Campos conhecidos pelas capturas: nome, resumo, descrição, trilha, repositório público, demo, vídeo e dois aceites. Limites de caracteres devem ser conferidos no painel autenticado.
 
 ## Nome
 Merenda Sem Desperdício
 
-## Frase de apresentação
-Planeje a merenda com presença e estoque: menos compras em excesso, mais transparência na cozinha escolar.
+## Resumo
+Planejamento semanal explicável da merenda: um só estoque, prioridade por validade e compras em embalagens inteiras.
 
 ## Descrição
-O Merenda Sem Desperdício ajuda equipes de alimentação escolar a planejar compras e preparo com base em refeições servidas, presença confirmada e estoque por validade. O objetivo é reduzir excesso de compras e desperdício de alimentos, sem coletar dados pessoais de alunos.
+O Merenda Sem Desperdício ajuda equipes de alimentação escolar a planejar cinco dias com um inventário compartilhado. Estima refeições por histórico agregado e margem, permite confirmar presença e calcula retiradas por lote, compras em embalagens inteiras e saldos disponíveis nos dias seguintes. Lotes vencidos são excluídos; os próximos a vencer recebem alertas e prioridade explicável.
 
-O usuário informa registros agregados de presença, margem, porções definidas pelo responsável e lotes disponíveis. O produto calcula a quantidade planejada, usa primeiro os lotes que vencem antes, exclui lotes vencidos e gera a compra em embalagens inteiras. O cálculo é transparente e editável; a presença confirmada substitui a estimativa. A lista pode ser exportada em CSV; o plano pode ser salvo no dispositivo e exportado/importado em JSON.
+Compara a ordem de entrada (FIFO) com prioridade por validade (FEFO), mantendo a mesma demanda, porções, preços, lotes e embalagens. Cada retirada tem data, origem e quantidade; o saldo nunca é contado duas vezes. O usuário exporta os dois cenários em CSV, salva localmente e recupera o plano por JSON.
 
-Na demonstração sintética, 240 matrículas e média de 192 refeições, com margem de 10%, resultam em 212 refeições estimadas. O plano utiliza 23 kg de estoque, exclui 3 kg vencidos e calcula R$149 de compras, contra R$310 para comprar todos os ingredientes para as matrículas sem considerar estoque. Essa diferença é potencial de compra entre cenários, não economia realizada nem impacto medido. Ao confirmar 230 pessoas, o plano recalcula a compra para R$171.
+No exemplo sintético, ambos os cenários atendem 1.045 refeições: FIFO projeta 41 kg de perdas e R$464 de compras; FEFO projeta 0 kg e R$263. Os 3 kg já vencidos ficam fora da redução. São resultados de simulação, não economia realizada ou impacto medido em escolas. A diferença pode ser zero ou desfavorável em outros cenários.
 
-O MVP funciona no navegador sem cadastro, APIs pagas ou dependências de produção. Foi desenvolvido originalmente em 30/11/2026 com assistência de IA. Inclui 15 testes automatizados aprovados e validação do fluxo no navegador. Não reutiliza código privado anterior ao evento. Seu escopo é um dia e um cardápio por plano; não substitui o nutricionista nem a inspeção dos alimentos. O próximo passo de validação é um piloto autorizado que compare compras, consumo e perdas registradas, sem atribuir ao produto resultados ainda não medidos.
+Aplicação original desenvolvida em 30/11/2026 com assistência de IA, sem reutilizar código privado anterior ao evento. Funciona sem cadastro, dados pessoais de alunos, APIs pagas ou dependências de produção. Inclui 31 testes aprovados, conservação por lote/dia e 300 cenários adversariais semanais; o vídeo mostra execução contínua real. O modo diário anterior permanece recuperável.
+
+Limites: um cardápio-base na semana, previsão simples não calibrada e compras disponíveis no dia da necessidade. Não substitui nutricionista, inspeção de alimentos ou registro do consumo real. Próximo passo: piloto autorizado medindo compras, consumo e perdas, sem alegar resultados ainda não demonstrados.
 
 ## Trilha
 Meio ambiente & economia verde
 
 ## Repositório público
-https://github.com/xmjunior/merenda-sem-desperdicio
+https://github.com/xmjunior/merenda-sem-desperdicio/tree/revision2/weekly-planner
 
-## Demo funcional
+## Demo
 https://merenda-sem-desperdicio-megalab.marioabi2004.chatgpt.site/
 
-## Vídeo separado
+## Vídeo
 https://merenda-sem-desperdicio-megalab.marioabi2004.chatgpt.site/video
-84 segundos. Português. Legendas integradas, sem áudio. Capturas reais da aplicação.
 
-## Aceite e envio
-Somente após autorização final do titular. Aceite inclui regulamento e compartilhamentos do item 13.1. Não marcar publicidade opcional. Verificar confirmação oficial após o envio e registrar a versão recebida.
+## Procedimento após autorização
+No painel Projeto, substituir resumo e descrição, conferir trilha e os três links, conferir os aceites já realizados pelo titular e clicar Enviar submissão (não apenas Salvar rascunho). Exigir confirmação «enviada · revisão 2» e conservar captura e horário. Não marcar autorizações opcionais de publicidade. Não há confirmação R2 neste expediente.
