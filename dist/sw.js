@@ -1,4 +1,4 @@
-const CACHE='merenda-v2.0';
+const CACHE='merenda-v2.1';
 const CORE=['./','./index.html','./style.css','./weekly.css','./weekly-app.js','./weekly-engine.js'];
 self.addEventListener('install',event=>{event.waitUntil(caches.open(CACHE).then(cache=>cache.addAll(CORE)));self.skipWaiting();});
 self.addEventListener('activate',event=>{event.waitUntil(caches.keys().then(keys=>Promise.all(keys.filter(k=>k.startsWith('merenda-')&&k!==CACHE&&!k.startsWith('merenda-daily')).map(k=>caches.delete(k)))));self.clients.claim();});

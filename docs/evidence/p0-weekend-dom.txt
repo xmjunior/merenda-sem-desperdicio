@@ -1,0 +1,242 @@
+- link "Pular para o planejamento":
+  - /url: "#week"
+- banner:
+  - link "merenda SEM DESPERDÍCIO":
+    - /url: ./
+    - generic: m
+    - text: merenda
+    - generic: SEM DESPERDÍCIO
+  - navigation "Principal":
+    - link "Semana":
+      - /url: "#week"
+    - link "Comparação":
+      - /url: "#comparison"
+    - link "Modo diário":
+      - /url: revisao-1/
+    - link "Vídeo":
+      - /url: video.html
+  - generic: Sem cadastro · dados locais
+- main:
+  - paragraph: PREVENÇÃO DE DESPERDÍCIO NA ALIMENTAÇÃO ESCOLAR
+  - heading "Uma semana. Um só estoque." [level=1]:
+    - text: Uma semana.
+    - text: Um só estoque.
+  - paragraph:
+    - text: O lote usado hoje não pode ser contado de novo amanhã.
+    - text: Planeje cinco dias, antecipe vencimentos e veja o motivo de cada compra.
+  - link "Planejar minha semana":
+    - /url: "#week"
+  - generic "Fluxo de estoque ao longo de cinco dias":
+    - generic: ESTOQUE COMPARTILHADO
+    - generic: "1"
+    - generic: "2"
+    - generic: "3"
+    - generic: "4"
+    - generic: "5"
+    - strong: Usar antes de vencer.
+    - paragraph:
+      - text: Demanda igual. Lotes iguais.
+      - text: Uma decisão de separação melhor.
+    - generic: Cálculo determinista, explicável e verificável
+  - strong: Demonstração com dados fictícios
+  - generic: Resultados projetados, não economia realizada. Porções e cardápio precisam da aprovação do nutricionista responsável.
+  - paragraph: PASSO 1 · DEMANDA DA SEMANA
+  - heading "Quem vai comer, em cada dia?" [level=2]
+  - button "Carregar exemplo semanal"
+  - text: Primeiro dia de serviço
+  - textbox "Primeiro dia de serviço": 2026-11-30
+  - text: Alunos matriculados
+  - spinbutton "Alunos matriculados": "240"
+  - text: Margem sobre a média (%)
+  - spinbutton "Margem sobre a média (%)": "10"
+  - strong: "1"
+  - generic: refeições nos cinco dias
+  - article:
+    - heading "seg." [level=3]
+    - paragraph: 30/11/2026
+    - text: Histórico de refeições
+    - textbox "Histórico do dia 1": 1, 1, 1
+    - text: Presença confirmada
+    - spinbutton "Presença confirmada do dia 1": "0"
+    - strong: "0"
+    - text: presença confirmada
+  - article:
+    - heading "ter." [level=3]
+    - paragraph: 01/12/2026
+    - text: Histórico de refeições
+    - textbox "Histórico do dia 2": 1, 1, 1
+    - text: Presença confirmada
+    - spinbutton "Presença confirmada do dia 2": "0"
+    - strong: "0"
+    - text: presença confirmada
+  - article:
+    - heading "qua." [level=3]
+    - paragraph: 02/12/2026
+    - text: Histórico de refeições
+    - textbox "Histórico do dia 3": 1, 1, 1
+    - text: Presença confirmada
+    - spinbutton "Presença confirmada do dia 3": "0"
+    - strong: "0"
+    - text: presença confirmada
+  - article:
+    - heading "qui." [level=3]
+    - paragraph: 03/12/2026
+    - text: Histórico de refeições
+    - textbox "Histórico do dia 4": 1, 1, 1
+    - text: Presença confirmada
+    - spinbutton "Presença confirmada do dia 4": "0"
+    - strong: "0"
+    - text: presença confirmada
+  - article:
+    - heading "sex." [level=3]
+    - paragraph: 04/12/2026
+    - text: Histórico de refeições
+    - textbox "Histórico do dia 5": 1, 1, 1
+    - text: Presença confirmada
+    - spinbutton "Presença confirmada do dia 5": "1"
+    - strong: "1"
+    - text: presença confirmada
+  - paragraph: Informe pelo menos três registros de dias comparáveis, separados por vírgula. Presença confirmada substitui a estimativa. Sem nomes de alunos. Fins de semana são pulados; feriados não são identificados automaticamente.
+  - paragraph: PASSO 2 · INVENTÁRIO ÚNICO
+  - heading "O que precisa sair primeiro?" [level=2]
+  - button "Adicionar ingrediente"
+  - generic "− Lote de sábado 10 kg · 1 lote(s) 1 lote(s) com alerta":
+    - text: −
+    - strong: Lote de sábado
+    - generic: 10 kg · 1 lote(s)
+    - generic: 1 lote(s) com alerta
+  - text: Ingrediente
+  - textbox "Nome do ingrediente semanal 1": Lote de sábado
+  - text: Porção crua (g)
+  - spinbutton "Porção semanal de Lote de sábado": "1000"
+  - text: Preço por kg (R$)
+  - spinbutton "Preço semanal de Lote de sábado": "1"
+  - text: Embalagem (kg)
+  - spinbutton "Embalagem semanal de Lote de sábado": "10"
+  - text: Validade da compra (dias)
+  - spinbutton "Validade de novas compras de Lote de sábado": "3"
+  - paragraph: "Lotes na ordem de entrada, do mais antigo para o mais recente. Validade da compra: dias após a aquisição; use 0 para consumir somente no dia."
+  - text: Lote
+  - textbox "Identificação do lote 1 de Lote de sábado": SAB
+  - text: Quantidade (kg)
+  - spinbutton "Quantidade do lote SAB de Lote de sábado": "10"
+  - text: Validade
+  - textbox "Validade do lote SAB de Lote de sábado": 2026-12-05
+  - generic: Vence antes do próximo serviço
+  - button "Remover lote SAB de Lote de sábado": Remover
+  - button "Adicionar lote de Lote de sábado"
+  - button "Remover ingrediente Lote de sábado"
+  - alert
+  - region "Validades que merecem atenção":
+    - paragraph: ANTES DE COMEÇAR
+    - heading "Validades que merecem atenção" [level=3]
+    - paragraph: 10 kg em lotes que vencem antes do próximo serviço (07/12/2026). 0 kg já vencidos no início, excluídos de ambos os planos.
+    - strong: Lote de sábado · SAB · 10 kg
+    - text: Vence em 05/12/2026
+  - paragraph: PASSO 3 · MESMAS REGRAS, OUTRA ORDEM
+  - heading "Compare antes de decidir." [level=2]
+  - button "Comparar e priorizar validades"
+  - paragraph: "Referência: usar lotes na ordem cadastrada (entrada). Proposta: usar primeiro os que vencem antes. Ambos atendem a mesma demanda, excluem vencidos e compartilham sobras entre os dias."
+  - article:
+    - generic: Perda projetada · referência
+    - strong: 9 kg
+    - generic: Ordem de entrada dos lotes
+  - article:
+    - generic: Perda projetada · proposta
+    - strong: 9 kg
+    - generic: Prioridade por validade (FEFO)
+  - article:
+    - generic: Diferença de perdas projetadas
+    - strong: 0 kg
+    - generic: Sem diferença de perdas entre as duas ordens neste cenário
+  - generic: Compra na referência
+  - strong: R$ 0,00
+  - generic: Compra na proposta
+  - strong: R$ 0,00
+  - generic: Diferença estimada
+  - strong: R$ 0,00
+  - paragraph: Ambos atendem 1 refeições e consomem 1 kg. 0 kg já vencidos ficam fora da redução. Diferença de compra = referência menos proposta; valores negativos indicam aumento de compra.
+  - article:
+    - strong: Lote de sábado · lote SAB
+    - text: "Separar 1 kg até 05/12/2026. Perda projetada deste lote: 9 kg na referência, 9 kg na proposta. Demanda insuficiente para usar tudo: sinalize o saldo ao responsável antes do vencimento."
+  - paragraph: A comparação não muda assistência, porções, preços, lotes ou embalagens. Já vencidos no início são excluídos de ambos e não entram na redução projetada. Se os lotes já estiverem na melhor ordem, a diferença pode ser zero. Priorizar validade não garante redução de compras em todo cenário.
+  - paragraph: PASSO 4 · LEVAR PARA A COZINHA
+  - heading "Plano proposto por dia" [level=2]
+  - button "Exportar comparação CSV"
+  - button "Imprimir este dia"
+  - group "Selecionar dia do plano":
+    - button "seg. 30/11" [pressed]
+    - button "ter. 01/12"
+    - button "qua. 02/12"
+    - button "qui. 03/12"
+    - button "sex. 04/12"
+  - paragraph: "30/11/2026 · 0 refeições confirmadas · compras do dia: R$ 0,00 · prioridade por validade"
+  - table:
+    - rowgroup:
+      - row "Ingrediente / preparo Separar dos lotes Comprar hoje Saldo após serviço":
+        - columnheader "Ingrediente / preparo"
+        - columnheader "Separar dos lotes"
+        - columnheader "Comprar hoje"
+        - columnheader "Saldo após serviço"
+    - rowgroup:
+      - row "Lote de sábado Preparar 0 kg Sem preparo neste dia 0 kg 0 embalagem(ns) de 10 kg R$ 0,00 10 kg":
+        - cell "Lote de sábado Preparar 0 kg":
+          - text: Lote de sábado
+          - generic: Preparar 0 kg
+        - cell "Sem preparo neste dia"
+        - cell "0 kg 0 embalagem(ns) de 10 kg R$ 0,00":
+          - text: 0 kg
+          - generic: 0 embalagem(ns) de 10 kg
+          - generic: R$ 0,00
+        - cell "10 kg"
+  - paragraph: As compras chegam no dia da necessidade. A validade das novas compras é uma hipótese editável no inventário. Quantidades são de ingredientes crus; o saldo após serviço ainda pode vencer depois, conforme a data do lote.
+  - generic "Conferir balanço de quantidades dos cinco dias" [active]
+  - table:
+    - rowgroup:
+      - row "Ingrediente Inicial + compras Consumido Vencido* Saldo para próximo serviço Balanço":
+        - columnheader "Ingrediente"
+        - columnheader "Inicial + compras"
+        - columnheader "Consumido"
+        - columnheader "Vencido*"
+        - columnheader "Saldo para próximo serviço"
+        - columnheader "Balanço"
+    - rowgroup:
+      - row "Lote de sábado 10 kg + 0 kg 1 kg 9 kg 0 kg Confere":
+        - cell "Lote de sábado"
+        - cell "10 kg + 0 kg"
+        - cell "1 kg"
+        - cell "9 kg"
+        - cell "0 kg"
+        - cell "Confere"
+  - paragraph: "*Inclui lotes já vencidos e perdas projetadas. Por ingrediente: inicial + compras = consumido + vencido + saldo. O saldo válido é o disponível no próximo dia útil após os cinco serviços: vencimentos no intervalo, inclusive sábado e domingo, entram nas perdas projetadas. Um lote que vence no próprio próximo dia continua válido para esse serviço; feriados exigem revisão humana."
+  - strong: Seu plano, sem depender de uma conta.
+  - status: Comparação calculada com os mesmos dados. Revise o plano por dia antes de usar.
+  - button "Salvar semana"
+  - button "Exportar plano JSON"
+  - text: Importar plano JSON
+  - button "Importar plano JSON"
+  - paragraph: POR QUE É DIFERENTE DO PLANO DIÁRIO?
+  - heading "A decisão de hoje muda o estoque de amanhã." [level=2]:
+    - text: A decisão de hoje
+    - text: muda o estoque de amanhã.
+  - paragraph: Somar cinco cálculos isolados pode contar o mesmo lote cinco vezes. Aqui, cada retirada tem origem, data e quantidade. O saldo passa ao dia seguinte uma única vez.
+  - paragraph: Para escolas públicas com recursos limitados, aproveitar alimentos antes da validade pode prevenir perdas e evitar compras desnecessárias. Sem cadastro ou dados pessoais de alunos. O benefício ambiental precisa ser medido em uso real; não estimamos CO₂ nem alegamos validação escolar.
+  - link "Abrir o modo diário preservado":
+    - /url: revisao-1/
+  - article:
+    - generic: "01"
+    - heading "Demanda transparente" [level=3]
+    - paragraph: Média do histórico de cada dia, acrescida da margem e limitada às matrículas. Confirmação manual prevalece. A previsão não é uma garantia; revise feriados, eventos e necessidades alimentares.
+  - article:
+    - generic: "02"
+    - heading "Caducidade antes de conveniência" [level=3]
+    - paragraph: FEFO usa primeiro o que vence antes. A referência FIFO segue a ordem de entrada cadastrada. Nenhum plano usa lotes após a validade; ambos respeitam as mesmas embalagens e preços.
+  - article:
+    - generic: "03"
+    - heading "Uma comparação que dá para auditar" [level=3]
+    - paragraph: CSV com os dois cenários, retiradas por lote e balanço de massa. Sem IA generativa, dados de crianças ou APIs pagas. Valores são simulações, não resultados de um piloto.
+- contentinfo:
+  - generic: Merenda Sem Desperdício · MEGALAB OMEGA
+  - generic: Hack Brasil 2026 · Meio ambiente & economia verde
+  - link "Código, testes e metodologia":
+    - /url: https://github.com/xmjunior/merenda-sem-desperdicio

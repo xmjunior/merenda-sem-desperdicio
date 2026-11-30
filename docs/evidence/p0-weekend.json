@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 2,
+  "students": 240,
+  "buffer": 10,
+  "days": [
+    {
+      "date": "2026-11-30",
+      "history": [
+        1,
+        1,
+        1
+      ],
+      "confirmed": 0
+    },
+    {
+      "date": "2026-12-01",
+      "history": [
+        1,
+        1,
+        1
+      ],
+      "confirmed": 0
+    },
+    {
+      "date": "2026-12-02",
+      "history": [
+        1,
+        1,
+        1
+      ],
+      "confirmed": 0
+    },
+    {
+      "date": "2026-12-03",
+      "history": [
+        1,
+        1,
+        1
+      ],
+      "confirmed": 0
+    },
+    {
+      "date": "2026-12-04",
+      "history": [
+        1,
+        1,
+        1
+      ],
+      "confirmed": 1
+    }
+  ],
+  "items": [
+    {
+      "id": "x",
+      "name": "Lote de sábado",
+      "grams": 1000,
+      "price": 1,
+      "pack": 10,
+      "purchaseShelfDays": 3,
+      "lots": [
+        {
+          "id": "SAB",
+          "kg": 10,
+          "expiry": "2026-12-05"
+        }
+      ]
+    }
+  ]
+}

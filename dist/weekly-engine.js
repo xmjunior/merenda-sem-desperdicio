@@ -7,6 +7,12 @@ export function serviceDates(start) {
   while(dates.length<5){const weekday=new Date(day+'T12:00:00Z').getUTCDay();if(weekday!==0&&weekday!==6)dates.push(day);day=addDays(day,1);}
   return dates;
 }
+// Próximo serviço: calendário útil atual (feriados precisam de revisão humana).
+export const nextServiceDate=last=>serviceDates(addDays(last,1))[0];
+// Apenas diferenças comparativas: tolerância absoluta de 0,0000001 kg/R$
+// e 64 ULPs relativos para somas grandes. Não modifica estoque, consumo ou custo.
+export function stableDifference(a,b){const delta=a-b;return Math.abs(delta)<=Math.max(1e-7,64*Number.EPSILON*Math.max(Math.abs(a),Math.abs(b)))?0:delta;}
+export const comparisonMoney=n=>(Math.abs(n)<0.005?0:n).toLocaleString('pt-BR',{style:'currency',currency:'BRL'});
 const validDate=v=>typeof v==='string'&&v>='2000-01-01'&&v<='2099-12-31'&&/^\d{4}-\d{2}-\d{2}$/.test(v)&&!Number.isNaN(Date.parse(v))&&new Date(v).toISOString().slice(0,10)===v;
 const numeric=(v,min,max)=>typeof v==='number'&&Number.isFinite(v)&&v>=min&&v<=max;
 const ceil=v=>Math.ceil(v-4*Number.EPSILON*Math.max(1,Math.abs(v)));
@@ -56,7 +62,7 @@ export function forecastDay(s,d){
 export function simulateWeek(s,policy='fefo'){
   const errors=validateWeek(s);if(errors.length)throw new Error(errors.join(' '));
   if(!['fifo','fefo'].includes(policy))throw new Error('Política de estoque inválida.');
-  const last=s.days.at(-1).date,first=s.days[0].date;
+  const last=s.days.at(-1).date,first=s.days[0].date,nextService=nextServiceDate(last);
   const items=s.items.map(item=>{
     let order=item.lots.length;
     const lots=item.lots.map((l,n)=>({...l,remaining:l.kg,used:0,expired:0,source:'initial',order:n,number:n+1}));
@@ -87,13 +93,13 @@ export function simulateWeek(s,policy='fefo'){
       }
       ledger.push({date:day.date,meals:f.meals,required,opening,allocations,packages,bought,cost:bought*item.price,closing:lots.reduce((n,l)=>n+l.remaining,0)});
     }
-    // Fecha o último dia. Um lote que vence nesse dia pode atender o serviço, mas não o seguinte.
-    expire(last,true,last);
+    // Fecha o intervalo até o próximo serviço, sem invalidar lotes que vencem nesse próprio dia.
+    expire(nextService,false,nextService);
     const initial=item.lots.reduce((n,l)=>n+l.kg,0),bought=purchases.reduce((n,p)=>n+p.kg,0),used=ledger.reduce((n,d)=>n+d.required,0),expired=expiryEvents.reduce((n,e)=>n+e.kg,0),remaining=lots.reduce((n,l)=>n+l.remaining,0);
     const alreadyExpired=expiryEvents.filter(e=>e.alreadyExpired).reduce((n,e)=>n+e.kg,0);
     return {id:item.id,name:item.name,price:item.price,pack:item.pack,initial,bought,used,expired,alreadyExpired,projectedLoss:expired-alreadyExpired,remaining,cost:purchases.reduce((n,p)=>n+p.cost,0),lots,ledger,purchases,expiryEvents,balanceError:initial+bought-used-expired-remaining};
   });
-  return {policy,days:s.days.map(d=>({date:d.date,...forecastDay(s,d)})),items,
+  return {policy,nextServiceDate:nextService,days:s.days.map(d=>({date:d.date,...forecastDay(s,d)})),items,
     totalMeals:s.days.reduce((n,d)=>n+forecastDay(s,d).meals,0),
     cost:items.reduce((n,i)=>n+i.cost,0),bought:items.reduce((n,i)=>n+i.bought,0),
     projectedLoss:items.reduce((n,i)=>n+i.projectedLoss,0),alreadyExpired:items.reduce((n,i)=>n+i.alreadyExpired,0),
@@ -106,9 +112,9 @@ export function compareWeek(s){
     if(l.kg<=0)continue;
     const out=optimized.items.find(x=>x.id===i.id).lots.find(x=>x.id===l.id&&x.source==='initial');
     if(l.expiry<s.days[0].date)alerts.push({itemId:i.id,item:i.name,lotId:l.id,type:'expired',expiry:l.expiry,kg:l.kg,used:0,loss:l.kg});
-    else if(l.expiry<=s.days.at(-1).date)alerts.push({itemId:i.id,item:i.name,lotId:l.id,type:'near',expiry:l.expiry,kg:l.kg,used:out.used,loss:out.expired});
+    else if(l.expiry<optimized.nextServiceDate)alerts.push({itemId:i.id,item:i.name,lotId:l.id,type:'near',expiry:l.expiry,kg:l.kg,used:out.used,loss:out.expired});
   }
-  return {baseline,optimized,lossReduction:baseline.projectedLoss-optimized.projectedLoss,costReduction:baseline.cost-optimized.cost,alerts};
+  return {baseline,optimized,lossReduction:stableDifference(baseline.projectedLoss,optimized.projectedLoss),costReduction:stableDifference(baseline.cost,optimized.cost),alerts};
 }
 const safeCell=value=>'"'+(/^[\s]*[=+@-]/.test(String(value))||/^[\t\r\n]/.test(String(value))?"'":'')+String(value).replaceAll('"','""')+'"';
 const dec=(v,d=3)=>v.toFixed(d).replace('.',',');

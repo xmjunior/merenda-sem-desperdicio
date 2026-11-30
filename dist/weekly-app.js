@@ -1,4 +1,4 @@
-import {exampleWeek,validateWeek,compareWeek,serviceDates,weeklyCSV,weeklyJSON,parseWeeklyJSON} from './weekly-engine.js';
+import {nextServiceDate,comparisonMoney,exampleWeek,validateWeek,compareWeek,serviceDates,weeklyCSV,weeklyJSON,parseWeeklyJSON} from './weekly-engine.js';
 const $=id=>document.getElementById(id);
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const fmt=n=>n.toLocaleString('pt-BR',{maximumFractionDigits:3}),kg=n=>fmt(n)+' kg',money=n=>n.toLocaleString('pt-BR',{style:'currency',currency:'BRL'});
@@ -31,12 +31,12 @@ function calculate(){
  comparison.optimized.days.forEach((d,n)=>{$('estimate-'+n).textContent=d.meals;$('estimate-mode-'+n).textContent=d.confirmed?'presença confirmada':'estimativa a confirmar';});
  state.items.forEach((i,n)=>{
   $('item-name-'+n).textContent=i.name;$('stock-summary-'+n).textContent=kg(i.lots.reduce((s,l)=>s+l.kg,0))+' · '+i.lots.length+' lote(s)';
-  const exp=i.lots.filter(l=>l.kg>0&&l.expiry<=state.days.at(-1).date).length;
+  const exp=i.lots.filter(l=>l.kg>0&&l.expiry<nextServiceDate(state.days.at(-1).date)).length;
   $('stock-warning-'+n).hidden=!exp;$('stock-warning-'+n).textContent=exp+' lote(s) com alerta';
-  i.lots.forEach((l,m)=>{const el=$(`lot-note-${n}-${m}`),expired=l.expiry<state.days[0].date;el.textContent=expired?'Já vencido · excluir':l.expiry<=state.days.at(-1).date?'Vence no horizonte':'Válido após a semana';el.classList.toggle('expired',expired);});
+  i.lots.forEach((l,m)=>{const el=$(`lot-note-${n}-${m}`),expired=l.expiry<state.days[0].date;el.textContent=expired?'Já vencido · excluir':l.expiry<nextServiceDate(state.days.at(-1).date)?'Vence antes do próximo serviço':'Válido após a semana';el.classList.toggle('expired',expired);});
  });
  const near=comparison.alerts.filter(a=>a.type==='near'),expired=comparison.optimized.alreadyExpired;
- $('risk-summary').textContent=`${kg(near.reduce((n,a)=>n+a.kg,0))} em lotes que vencem durante o horizonte. ${kg(expired)} já vencidos no início, excluídos de ambos os planos.`;
+ $('risk-summary').textContent=`${kg(near.reduce((n,a)=>n+a.kg,0))} em lotes que vencem antes do próximo serviço (${dateLabel(comparison.optimized.nextServiceDate)}). ${kg(expired)} já vencidos no início, excluídos de ambos os planos.`;
  $('risk-list').innerHTML=comparison.alerts.map(a=>`<div class="risk-chip ${a.type==='expired'?'expired':''}"><strong>${esc(a.item)} · ${esc(a.lotId)} · ${kg(a.kg)}</strong>${a.type==='expired'?'Vencido em ':'Vence em '}${dateLabel(a.expiry)}</div>`).join('')||'<p>Nenhum lote informado vence até o fim da semana.</p>';
  $('baseline-only').hidden=compared;$('comparison-result').hidden=!compared;$('initial-loss').textContent=kg(comparison.baseline.projectedLoss);$('initial-cost').textContent=money(comparison.baseline.cost);
  if(compared)renderComparison();renderDay();return true;
@@ -46,7 +46,7 @@ function renderComparison(){
  $('baseline-loss').textContent=kg(b.projectedLoss);$('proposed-loss').textContent=kg(p.projectedLoss);$('loss-reduction').textContent=kg(comparison.lossReduction);
  $('loss-caption').textContent=comparison.lossReduction>0?'Redução projetada no cenário demonstrado; não medida em campo':comparison.lossReduction===0?'Sem diferença de perdas entre as duas ordens neste cenário':'A proposta aumenta perdas neste cenário: revise as hipóteses antes de usar';
  const scale=Math.max(b.projectedLoss,p.projectedLoss,1);$('baseline-bar').style.width=(100*b.projectedLoss/scale)+'%';$('proposed-bar').style.width=(100*p.projectedLoss/scale)+'%';
- $('baseline-purchase').textContent=money(b.cost);$('proposed-purchase').textContent=money(p.cost);$('cost-difference').textContent=money(comparison.costReduction);
+ $('baseline-purchase').textContent=money(b.cost);$('proposed-purchase').textContent=money(p.cost);$('cost-difference').textContent=comparisonMoney(comparison.costReduction);
  $('comparison-context').textContent=`Ambos atendem ${fmt(p.totalMeals)} refeições e consomem ${kg(p.used)}. ${kg(p.alreadyExpired)} já vencidos ficam fora da redução. Diferença de compra = referência menos proposta; valores negativos indicam aumento de compra.`;
  const messages=comparison.alerts.filter(a=>a.type==='near').map(a=>{const item=state.items.find(i=>i.id===a.itemId);const old=comparison.baseline.items.find(i=>i.id===item.id).lots.find(l=>l.id===a.lotId&&l.source==='initial');return `<article class="explanation"><strong>${esc(a.item)} · lote ${esc(a.lotId)}</strong><span>Separar ${kg(a.used)} até ${dateLabel(a.expiry)}. Perda projetada deste lote: ${kg(old.expired)} na referência, ${kg(a.loss)} na proposta.${a.loss>0?' Demanda insuficiente para usar tudo: sinalize o saldo ao responsável antes do vencimento.':''}</span></article>`;});
  $('explanations').innerHTML=messages.join('')||'<article class="explanation"><strong>Sem lotes próximos de vencer</strong><span>A ordem pode não mudar o resultado. O inventário continua compartilhado e as compras respeitam embalagens inteiras.</span></article>';

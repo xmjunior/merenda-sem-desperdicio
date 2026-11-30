@@ -11,7 +11,7 @@ Planejamento semanal explicável para alimentação escolar. MEGALAB OMEGA · Ha
 
 Abra **Carregar exemplo semanal**, confira as validades e clique **Comparar e priorizar validades**. Os cinco dias atendem 1.045 refeições. Com os mesmos dados, FIFO projeta 41 kg de perda e R$464 de compras; FEFO projeta 0 kg e R$263. Os 3 kg já vencidos são excluídos dos dois cenários, não contados como perda evitada. Exporte o CSV com ambos os cenários e confira cada retirada.
 
-**Dados sintéticos. Não há economia realizada, piloto escolar, receita ou impacto ambiental comprovado.** O exemplo demonstra um mecanismo, não um resultado típico garantido. Se os lotes já estiverem ordenados pela validade, a diferença pode ser zero. FEFO não garante a menor compra em todos os cenários.
+**Dados sintéticos. Não há economia realizada, piloto escolar, receita ou impacto ambiental comprovado.** O exemplo é didático e favorável ao FEFO: lotes próximos a vencer entram depois dos de validade longa. Demonstra um mecanismo, não um resultado típico garantido. Quando entrada e validade têm a mesma ordem, os resultados podem ser iguais; há teste específico. Se os lotes já estiverem ordenados pela validade, a diferença pode ser zero. FEFO não garante a menor compra em todos os cenários.
 
 ## Executar
 
@@ -21,7 +21,7 @@ Node 20+ e Python 3; sem instalação de dependências: `npm test` e `npm start`
 
 Cinco dias úteis, pulando fins de semana. A demanda é a média de registros agregados de dias comparáveis, acrescida da margem, arredondada e limitada às matrículas. A presença confirmada, inclusive zero, substitui a previsão. Feriados e eventos exigem revisão humana.
 
-Cada ingrediente mantém um único inventário. O consumo de um lote reduz seu saldo para os próximos dias. FIFO segue a ordem de entrada cadastrada; FEFO prioriza validade. Ambos excluem vencidos, atendem a mesma demanda e compram apenas envases inteiros. Compras chegam no dia da necessidade; sua validade é uma hipótese editável. Sobras são carregadas, nunca contadas duas vezes. Validade no dia permite uso até seu encerramento; o saldo vencido ao final do horizonte entra nas perdas projetadas. O balanço é estoque inicial + compras = consumo + vencidos + saldo final.
+Cada ingrediente mantém um único inventário. O consumo de um lote reduz seu saldo para os próximos dias. FIFO segue a ordem de entrada cadastrada; FEFO prioriza validade. Ambos excluem vencidos, atendem a mesma demanda e compram apenas envases inteiros. Compras chegam no dia da necessidade; sua validade é uma hipótese editável. Sobras são carregadas, nunca contadas duas vezes. Validade no dia permite uso até seu encerramento; o saldo que vence antes do próximo serviço útil após o quinto dia entra nas perdas projetadas, inclusive durante o fim de semana; lotes que vencem no próprio próximo serviço continuam válidos naquele dia. O balanço é estoque inicial + compras = consumo + vencidos + saldo final.
 
 Um cardápio-base e porções fixas por ingrediente durante a semana. Não há otimização nutricional, previsão calibrada, sincronização multiusuário ou integração com compras públicas. Nutricionista e equipe local validam cardápio, quantidades, higiene e conservação. É planejamento, não registro automático do consumo realizado.
 
@@ -31,7 +31,7 @@ Um cardápio-base e porções fixas por ingrediente durante a semana. Não há o
 
 ## Evidências
 
-31 testes: 15 do motor diário e 16 semanais, incluindo 300 cenários adversariais semanais em ambas as políticas e 100 cenários diários. Conferem validade, estoque insuficiente/abundante, presença variável, embalagens, conservação por lote e por dia, exportação e regressão do primeiro dia.
+43 testes: 15 do motor diário e 28 semanais, incluindo 300 cenários adversariais semanais em ambas as políticas e 100 cenários diários. Conferem validade, estoque insuficiente/abundante, presença variável, embalagens, conservação por lote e por dia, exportação e regressão do primeiro dia.
 
 Veja `docs/evidence/R2_VALIDACAO.md`, `docs/evidence/r2-tests.txt`, `docs/REVISAO_2_DECISAO.md` e `docs/FORMULARIO_PT.md`. Auditoria independente anterior: `docs/AUDITORIA_20261130.md`; não houve nova auditoria independente de R2.
 
