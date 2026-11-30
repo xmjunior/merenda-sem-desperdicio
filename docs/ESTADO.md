@@ -1,4 +1,4 @@
-# Candidata residual — em fechamento
+# Candidata residual — publicada e verificada
 
 Ramo candidate/residual-actions, 49/49 PASS; ações residuais e exemplo de empate. R1 continua oficialmente recebida. Não reenviar sem autorização. R2 corrigida preservada: tag r2-corrected-43pass-20261130, commit 948cf3a234cb72f5dac9b808897bb78843acf0fb, backup SHA-256 0373f7695fc46051b19d00d94f910464366d895e004c430f3787a340bc7bc0cf.
 
@@ -17,3 +17,5 @@ R1: tag hackbrasil-revisao-1, commit 33ba3dc71a356d11955f04eeabf94d329b204d89, Z
 Evidências: docs/evidence/P0_CORRECOES.md, r2-p0-tests.txt, p0-public.txt, p0-video-public.json, P0_SHA256SUMS. Formulário definitivo: docs/FORMULARIO_PT.md. Backup, hash e tempos finais: registro mestre privado docs/hack-brasil/HANDOFF_20261130.md em megalab-omega-core, ramo handoff/hack-brasil-20261130.
 
 Bloqueio: painel /painel/projeto redireciona a /painel/entrar neste navegador. Campos atuais não conferidos; nenhuma credencial solicitada e nenhum reenvio feito. Próxima ação: autorização final + sessão do titular para conferir campos e enviar; exigir confirmação enviada · revisão 2. Prazo 23:59 BRT; manter código público até 15/12 e respeitar congelamento.
+
+Candidata publicada Sites versão 5; 49/49 PASS, navegador público e vídeo PASS. Código 235f26a384b2acf65bfe3ec46b02550fe0f9f784. Apenas evidências/documentação posteriores. Aguardando autorização e sessão autenticada para conferência final do formulário.

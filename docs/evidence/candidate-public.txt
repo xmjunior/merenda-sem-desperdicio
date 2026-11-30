@@ -1,0 +1,661 @@
+- link "Pular para o planejamento":
+  - /url: "#week"
+- banner:
+  - link "merenda SEM DESPERDÍCIO":
+    - /url: ./
+    - generic: m
+    - text: merenda
+    - generic: SEM DESPERDÍCIO
+  - navigation "Principal":
+    - link "Semana":
+      - /url: "#week"
+    - link "Comparação":
+      - /url: "#comparison"
+    - link "Modo diário":
+      - /url: revisao-1/
+    - link "Vídeo":
+      - /url: video.html
+  - generic: Sem cadastro · dados locais
+- main:
+  - paragraph: PREVENÇÃO DE DESPERDÍCIO NA ALIMENTAÇÃO ESCOLAR
+  - heading "Uma semana. Um só estoque." [level=1]:
+    - text: Uma semana.
+    - text: Um só estoque.
+  - paragraph:
+    - text: O lote usado hoje não pode ser contado de novo amanhã.
+    - text: Planeje cinco dias, antecipe vencimentos e veja o motivo de cada compra.
+  - link "Planejar minha semana":
+    - /url: "#week"
+  - generic "Fluxo de estoque ao longo de cinco dias":
+    - generic: ESTOQUE COMPARTILHADO
+    - generic: "1"
+    - generic: "2"
+    - generic: "3"
+    - generic: "4"
+    - generic: "5"
+    - strong: Usar antes de vencer.
+    - paragraph:
+      - text: Demanda igual. Lotes iguais.
+      - text: Uma decisão de separação melhor.
+    - generic: Cálculo determinista, explicável e verificável
+  - strong: Demonstração com dados fictícios
+  - generic: Resultados projetados, não economia realizada. Porções e cardápio precisam da aprovação do nutricionista responsável.
+  - paragraph: PASSO 1 · DEMANDA DA SEMANA
+  - heading "Quem vai comer, em cada dia?" [level=2]
+  - button "Exemplo de empate e excedente"
+  - button "Carregar exemplo semanal"
+  - text: Primeiro dia de serviço
+  - textbox "Primeiro dia de serviço": 2026-12-01
+  - text: Alunos matriculados
+  - spinbutton "Alunos matriculados": "240"
+  - text: Margem sobre a média (%)
+  - spinbutton "Margem sobre a média (%)": "10"
+  - strong: "1.045"
+  - generic: refeições nos cinco dias
+  - article:
+    - heading "ter." [level=3]
+    - paragraph: 01/12/2026
+    - text: Histórico de refeições
+    - textbox "Histórico do dia 1": 180, 190, 200
+    - text: Presença confirmada
+    - spinbutton "Presença confirmada do dia 1"
+    - strong: "209"
+    - text: estimativa a confirmar
+  - article:
+    - heading "qua." [level=3]
+    - paragraph: 02/12/2026
+    - text: Histórico de refeições
+    - textbox "Histórico do dia 2": 190, 200, 210
+    - text: Presença confirmada
+    - spinbutton "Presença confirmada do dia 2"
+    - strong: "220"
+    - text: estimativa a confirmar
+  - article:
+    - heading "qui." [level=3]
+    - paragraph: 03/12/2026
+    - text: Histórico de refeições
+    - textbox "Histórico do dia 3": 170, 180, 190
+    - text: Presença confirmada
+    - spinbutton "Presença confirmada do dia 3"
+    - strong: "198"
+    - text: estimativa a confirmar
+  - article:
+    - heading "sex." [level=3]
+    - paragraph: 04/12/2026
+    - text: Histórico de refeições
+    - textbox "Histórico do dia 4": 200, 210, 220
+    - text: Presença confirmada
+    - spinbutton "Presença confirmada do dia 4"
+    - strong: "231"
+    - text: estimativa a confirmar
+  - article:
+    - heading "seg." [level=3]
+    - paragraph: 07/12/2026
+    - text: Histórico de refeições
+    - textbox "Histórico do dia 5": 160, 170, 180
+    - text: Presença confirmada
+    - spinbutton "Presença confirmada do dia 5"
+    - strong: "187"
+    - text: estimativa a confirmar
+  - paragraph: Informe pelo menos três registros de dias comparáveis, separados por vírgula. Presença confirmada substitui a estimativa. Sem nomes de alunos. Fins de semana são pulados; feriados não são identificados automaticamente.
+  - paragraph: PASSO 2 · INVENTÁRIO ÚNICO
+  - heading "O que precisa sair primeiro?" [level=2]
+  - button "Adicionar ingrediente"
+  - generic "− Arroz 67 kg · 2 lote(s) 1 lote(s) com alerta":
+    - text: −
+    - strong: Arroz
+    - generic: 67 kg · 2 lote(s)
+    - generic: 1 lote(s) com alerta
+  - text: Ingrediente
+  - textbox "Nome do ingrediente semanal 1": Arroz
+  - text: Porção crua (g)
+  - spinbutton "Porção semanal de Arroz": "60"
+  - text: Preço por kg (R$)
+  - spinbutton "Preço semanal de Arroz": "6"
+  - text: Embalagem (kg)
+  - spinbutton "Embalagem semanal de Arroz": "5"
+  - text: Validade da compra (dias)
+  - spinbutton "Validade de novas compras de Arroz": "30"
+  - paragraph: "Lotes na ordem de entrada, do mais antigo para o mais recente. Validade da compra: dias após a aquisição; use 0 para consumir somente no dia."
+  - text: Lote
+  - textbox "Identificação do lote 1 de Arroz": A1
+  - text: Quantidade (kg)
+  - spinbutton "Quantidade do lote A1 de Arroz": "55"
+  - text: Validade
+  - textbox "Validade do lote A1 de Arroz": 2026-12-30
+  - generic: Válido após a semana
+  - button "Remover lote A1 de Arroz": Remover
+  - text: Lote
+  - textbox "Identificação do lote 2 de Arroz": A2
+  - text: Quantidade (kg)
+  - spinbutton "Quantidade do lote A2 de Arroz": "12"
+  - text: Validade
+  - textbox "Validade do lote A2 de Arroz": 2026-12-03
+  - generic: Vence antes do próximo serviço
+  - button "Remover lote A2 de Arroz": Remover
+  - button "Adicionar lote de Arroz"
+  - button "Remover ingrediente Arroz"
+  - generic "+ Feijão 23 kg · 2 lote(s) 1 lote(s) com alerta":
+    - text: +
+    - strong: Feijão
+    - generic: 23 kg · 2 lote(s)
+    - generic: 1 lote(s) com alerta
+  - generic "+ Abóbora 79 kg · 3 lote(s) 2 lote(s) com alerta":
+    - text: +
+    - strong: Abóbora
+    - generic: 79 kg · 3 lote(s)
+    - generic: 2 lote(s) com alerta
+  - generic "+ Cenoura 30 kg · 2 lote(s) 1 lote(s) com alerta":
+    - text: +
+    - strong: Cenoura
+    - generic: 30 kg · 2 lote(s)
+    - generic: 1 lote(s) com alerta
+  - alert
+  - region "Validades que merecem atenção":
+    - paragraph: ANTES DE COMEÇAR
+    - heading "Validades que merecem atenção" [level=3]
+    - paragraph: 41 kg em lotes que vencem antes do próximo serviço (08/12/2026). 3 kg já vencidos no início, excluídos de ambos os planos.
+    - strong: Arroz · A2 · 12 kg
+    - text: Vence em 03/12/2026
+    - strong: Feijão · F2 · 3 kg
+    - text: Vence em 01/12/2026
+    - strong: Abóbora · B2 · 16 kg
+    - text: Vence em 02/12/2026
+    - strong: Abóbora · B3 · 3 kg
+    - text: Vencido em 29/11/2026
+    - strong: Cenoura · C2 · 10 kg
+    - text: Vence em 02/12/2026
+  - paragraph: PASSO 3 · MESMAS REGRAS, OUTRA ORDEM
+  - heading "Compare antes de decidir." [level=2]
+  - button "Comparar e priorizar validades" [active]
+  - paragraph: "Referência: usar lotes na ordem cadastrada (entrada). Proposta: usar primeiro os que vencem antes. Ambos atendem a mesma demanda, excluem vencidos e compartilham sobras entre os dias."
+  - article:
+    - generic: Perda projetada · referência
+    - strong: 41 kg
+    - generic: Ordem de entrada dos lotes
+  - article:
+    - generic: Perda projetada · proposta
+    - strong: 0 kg
+    - generic: Prioridade por validade (FEFO)
+  - article:
+    - generic: Diferença de perdas projetadas
+    - strong: 41 kg
+    - generic: Redução projetada no cenário demonstrado; não medida em campo
+  - generic: Compra na referência
+  - strong: R$ 464,00
+  - generic: Compra na proposta
+  - strong: R$ 263,00
+  - generic: Diferença estimada
+  - strong: R$ 201,00
+  - paragraph: Ambos atendem 1.045 refeições e consomem 229,9 kg. 3 kg já vencidos ficam fora da redução. Diferença de compra = referência menos proposta; valores negativos indicam aumento de compra.
+  - article:
+    - strong: Arroz · lote A2
+    - text: "Separar 12 kg até 03/12/2026. Perda projetada deste lote: 12 kg na referência, 0 kg na proposta."
+  - article:
+    - strong: Feijão · lote F2
+    - text: "Separar 3 kg até 01/12/2026. Perda projetada deste lote: 3 kg na referência, 0 kg na proposta."
+  - article:
+    - strong: Abóbora · lote B2
+    - text: "Separar 16 kg até 02/12/2026. Perda projetada deste lote: 16 kg na referência, 0 kg na proposta."
+  - article:
+    - strong: Cenoura · lote C2
+    - text: "Separar 10 kg até 02/12/2026. Perda projetada deste lote: 10 kg na referência, 0 kg na proposta."
+  - paragraph: "A comparação não muda assistência, porções, preços, lotes ou embalagens. Já vencidos no início são excluídos de ambos e não entram na redução projetada. Se os lotes já estiverem na melhor ordem, a diferença pode ser zero. Priorizar validade não garante redução de compras em todo cenário. No exemplo de empate, entrada já segue validade e B2 contém 40 kg de abóbora: sobra por falta de demanda antes do vencimento. Trocar a ordem não resolve esse excedente; o responsável precisa revisar as ações propostas."
+  - paragraph: DO ALERTA À REVISÃO RESPONSÁVEL
+  - heading "O que ainda pode se perder?" [level=2]
+  - status: Nenhuma perda residual projetada em lotes válidos neste cenário FEFO. Lotes já vencidos continuam excluídos; resultado não é garantia de impacto real.
+  - paragraph: Ações baseadas no saldo realmente projetado pelo motor FEFO, incluindo sobras de compras. Consideram os cinco serviços com demanda e a validade; feriados exigem revisão. Não são ordens de consumo ou doação.
+  - paragraph: PASSO 4 · LEVAR PARA A COZINHA
+  - heading "Plano proposto por dia" [level=2]
+  - button "Exportar comparação CSV"
+  - button "Imprimir este dia"
+  - group "Selecionar dia do plano":
+    - button "ter. 01/12" [pressed]
+    - button "qua. 02/12"
+    - button "qui. 03/12"
+    - button "sex. 04/12"
+    - button "seg. 07/12"
+  - paragraph: "01/12/2026 · 209 refeições estimadas, a confirmar · compras do dia: R$ 0,00 · prioridade por validade"
+  - table:
+    - rowgroup:
+      - row "Ingrediente / preparo Separar dos lotes Comprar hoje Saldo após serviço":
+        - columnheader "Ingrediente / preparo"
+        - columnheader "Separar dos lotes"
+        - columnheader "Comprar hoje"
+        - columnheader "Saldo após serviço"
+    - rowgroup:
+      - 'row "Arroz Preparar 12,54 kg Estoque A2: 12 kg Validade 03/12/2026 Estoque A1: 0,54 kg Validade 30/12/2026 0 kg 0 embalagem(ns) de 5 kg R$ 0,00 54,46 kg"':
+        - cell "Arroz Preparar 12,54 kg":
+          - text: Arroz
+          - generic: Preparar 12,54 kg
+        - 'cell "Estoque A2: 12 kg Validade 03/12/2026 Estoque A1: 0,54 kg Validade 30/12/2026"':
+          - text: Estoque
+          - strong: A2
+          - text: ": 12 kg"
+          - generic: Validade 03/12/2026
+          - text: Estoque
+          - strong: A1
+          - text: ": 0,54 kg"
+          - generic: Validade 30/12/2026
+        - cell "0 kg 0 embalagem(ns) de 5 kg R$ 0,00":
+          - text: 0 kg
+          - generic: 0 embalagem(ns) de 5 kg
+          - generic: R$ 0,00
+        - cell "54,46 kg"
+      - 'row "Feijão Preparar 8,36 kg Estoque F2: 3 kg Validade 01/12/2026 Estoque F1: 5,36 kg Validade 30/12/2026 0 kg 0 embalagem(ns) de 1 kg R$ 0,00 14,64 kg"':
+        - cell "Feijão Preparar 8,36 kg":
+          - text: Feijão
+          - generic: Preparar 8,36 kg
+        - 'cell "Estoque F2: 3 kg Validade 01/12/2026 Estoque F1: 5,36 kg Validade 30/12/2026"':
+          - text: Estoque
+          - strong: F2
+          - text: ": 3 kg"
+          - generic: Validade 01/12/2026
+          - text: Estoque
+          - strong: F1
+          - text: ": 5,36 kg"
+          - generic: Validade 30/12/2026
+        - cell "0 kg 0 embalagem(ns) de 1 kg R$ 0,00":
+          - text: 0 kg
+          - generic: 0 embalagem(ns) de 1 kg
+          - generic: R$ 0,00
+        - cell "14,64 kg"
+      - 'row "Abóbora Preparar 16,72 kg Estoque B2: 16 kg Validade 02/12/2026 Estoque B1: 0,72 kg Validade 10/12/2026 0 kg 0 embalagem(ns) de 1 kg R$ 0,00 59,28 kg"':
+        - cell "Abóbora Preparar 16,72 kg":
+          - text: Abóbora
+          - generic: Preparar 16,72 kg
+        - 'cell "Estoque B2: 16 kg Validade 02/12/2026 Estoque B1: 0,72 kg Validade 10/12/2026"':
+          - text: Estoque
+          - strong: B2
+          - text: ": 16 kg"
+          - generic: Validade 02/12/2026
+          - text: Estoque
+          - strong: B1
+          - text: ": 0,72 kg"
+          - generic: Validade 10/12/2026
+        - cell "0 kg 0 embalagem(ns) de 1 kg R$ 0,00":
+          - text: 0 kg
+          - generic: 0 embalagem(ns) de 1 kg
+          - generic: R$ 0,00
+        - cell "59,28 kg"
+      - 'row "Cenoura Preparar 8,36 kg Estoque C2: 8,36 kg Validade 02/12/2026 0 kg 0 embalagem(ns) de 1 kg R$ 0,00 21,64 kg"':
+        - cell "Cenoura Preparar 8,36 kg":
+          - text: Cenoura
+          - generic: Preparar 8,36 kg
+        - 'cell "Estoque C2: 8,36 kg Validade 02/12/2026"':
+          - text: Estoque
+          - strong: C2
+          - text: ": 8,36 kg"
+          - generic: Validade 02/12/2026
+        - cell "0 kg 0 embalagem(ns) de 1 kg R$ 0,00":
+          - text: 0 kg
+          - generic: 0 embalagem(ns) de 1 kg
+          - generic: R$ 0,00
+        - cell "21,64 kg"
+  - paragraph: As compras chegam no dia da necessidade. A validade das novas compras é uma hipótese editável no inventário. Quantidades são de ingredientes crus; o saldo após serviço ainda pode vencer depois, conforme a data do lote.
+  - generic "Conferir balanço de quantidades dos cinco dias"
+  - strong: Seu plano, sem depender de uma conta.
+  - status: Comparação calculada com os mesmos dados. Revise o plano por dia antes de usar.
+  - button "Salvar semana"
+  - button "Exportar plano JSON"
+  - text: Importar plano JSON
+  - button "Importar plano JSON"
+  - paragraph: POR QUE É DIFERENTE DO PLANO DIÁRIO?
+  - heading "A decisão de hoje muda o estoque de amanhã." [level=2]:
+    - text: A decisão de hoje
+    - text: muda o estoque de amanhã.
+  - paragraph: Somar cinco cálculos isolados pode contar o mesmo lote cinco vezes. Aqui, cada retirada tem origem, data e quantidade. O saldo passa ao dia seguinte uma única vez.
+  - paragraph: Para escolas públicas com recursos limitados, aproveitar alimentos antes da validade pode prevenir perdas e evitar compras desnecessárias. Sem cadastro ou dados pessoais de alunos. O benefício ambiental precisa ser medido em uso real; não estimamos CO₂ nem alegamos validação escolar.
+  - link "Abrir o modo diário preservado":
+    - /url: revisao-1/
+  - article:
+    - generic: "01"
+    - heading "Demanda transparente" [level=3]
+    - paragraph: Média do histórico de cada dia, acrescida da margem e limitada às matrículas. Confirmação manual prevalece. A previsão não é uma garantia; revise feriados, eventos e necessidades alimentares.
+  - article:
+    - generic: "02"
+    - heading "Caducidade antes de conveniência" [level=3]
+    - paragraph: FEFO usa primeiro o que vence antes. A referência FIFO segue a ordem de entrada cadastrada. Nenhum plano usa lotes após a validade; ambos respeitam as mesmas embalagens e preços.
+  - article:
+    - generic: "03"
+    - heading "Uma comparação que dá para auditar" [level=3]
+    - paragraph: CSV com os dois cenários, retiradas por lote e balanço de massa. Sem IA generativa, dados de crianças ou APIs pagas. Valores são simulações, não resultados de um piloto.
+- contentinfo:
+  - generic: Merenda Sem Desperdício · MEGALAB OMEGA
+  - generic: Hack Brasil 2026 · Meio ambiente & economia verde
+  - link "Código, testes e metodologia":
+    - /url: https://github.com/xmjunior/merenda-sem-desperdicio
+--- EMPATE ---
+- link "Pular para o planejamento":
+  - /url: "#week"
+- banner:
+  - link "merenda SEM DESPERDÍCIO":
+    - /url: ./
+    - generic: m
+    - text: merenda
+    - generic: SEM DESPERDÍCIO
+  - navigation "Principal":
+    - link "Semana":
+      - /url: "#week"
+    - link "Comparação":
+      - /url: "#comparison"
+    - link "Modo diário":
+      - /url: revisao-1/
+    - link "Vídeo":
+      - /url: video.html
+  - generic: Sem cadastro · dados locais
+- main:
+  - paragraph: PREVENÇÃO DE DESPERDÍCIO NA ALIMENTAÇÃO ESCOLAR
+  - heading "Uma semana. Um só estoque." [level=1]:
+    - text: Uma semana.
+    - text: Um só estoque.
+  - paragraph:
+    - text: O lote usado hoje não pode ser contado de novo amanhã.
+    - text: Planeje cinco dias, antecipe vencimentos e veja o motivo de cada compra.
+  - link "Planejar minha semana":
+    - /url: "#week"
+  - generic "Fluxo de estoque ao longo de cinco dias":
+    - generic: ESTOQUE COMPARTILHADO
+    - generic: "1"
+    - generic: "2"
+    - generic: "3"
+    - generic: "4"
+    - generic: "5"
+    - strong: Usar antes de vencer.
+    - paragraph:
+      - text: Demanda igual. Lotes iguais.
+      - text: Uma decisão de separação melhor.
+    - generic: Cálculo determinista, explicável e verificável
+  - strong: Demonstração com dados fictícios
+  - generic: Resultados projetados, não economia realizada. Porções e cardápio precisam da aprovação do nutricionista responsável.
+  - paragraph: PASSO 1 · DEMANDA DA SEMANA
+  - heading "Quem vai comer, em cada dia?" [level=2]
+  - button "Exemplo de empate e excedente"
+  - button "Carregar exemplo semanal"
+  - text: Primeiro dia de serviço
+  - textbox "Primeiro dia de serviço": 2026-12-01
+  - text: Alunos matriculados
+  - spinbutton "Alunos matriculados": "240"
+  - text: Margem sobre a média (%)
+  - spinbutton "Margem sobre a média (%)": "10"
+  - strong: "1.045"
+  - generic: refeições nos cinco dias
+  - article:
+    - heading "ter." [level=3]
+    - paragraph: 01/12/2026
+    - text: Histórico de refeições
+    - textbox "Histórico do dia 1": 180, 190, 200
+    - text: Presença confirmada
+    - spinbutton "Presença confirmada do dia 1"
+    - strong: "209"
+    - text: estimativa a confirmar
+  - article:
+    - heading "qua." [level=3]
+    - paragraph: 02/12/2026
+    - text: Histórico de refeições
+    - textbox "Histórico do dia 2": 190, 200, 210
+    - text: Presença confirmada
+    - spinbutton "Presença confirmada do dia 2"
+    - strong: "220"
+    - text: estimativa a confirmar
+  - article:
+    - heading "qui." [level=3]
+    - paragraph: 03/12/2026
+    - text: Histórico de refeições
+    - textbox "Histórico do dia 3": 170, 180, 190
+    - text: Presença confirmada
+    - spinbutton "Presença confirmada do dia 3"
+    - strong: "198"
+    - text: estimativa a confirmar
+  - article:
+    - heading "sex." [level=3]
+    - paragraph: 04/12/2026
+    - text: Histórico de refeições
+    - textbox "Histórico do dia 4": 200, 210, 220
+    - text: Presença confirmada
+    - spinbutton "Presença confirmada do dia 4"
+    - strong: "231"
+    - text: estimativa a confirmar
+  - article:
+    - heading "seg." [level=3]
+    - paragraph: 07/12/2026
+    - text: Histórico de refeições
+    - textbox "Histórico do dia 5": 160, 170, 180
+    - text: Presença confirmada
+    - spinbutton "Presença confirmada do dia 5"
+    - strong: "187"
+    - text: estimativa a confirmar
+  - paragraph: Informe pelo menos três registros de dias comparáveis, separados por vírgula. Presença confirmada substitui a estimativa. Sem nomes de alunos. Fins de semana são pulados; feriados não são identificados automaticamente.
+  - paragraph: PASSO 2 · INVENTÁRIO ÚNICO
+  - heading "O que precisa sair primeiro?" [level=2]
+  - button "Adicionar ingrediente"
+  - generic "− Arroz 67 kg · 2 lote(s) 1 lote(s) com alerta":
+    - text: −
+    - strong: Arroz
+    - generic: 67 kg · 2 lote(s)
+    - generic: 1 lote(s) com alerta
+  - text: Ingrediente
+  - textbox "Nome do ingrediente semanal 1": Arroz
+  - text: Porção crua (g)
+  - spinbutton "Porção semanal de Arroz": "60"
+  - text: Preço por kg (R$)
+  - spinbutton "Preço semanal de Arroz": "6"
+  - text: Embalagem (kg)
+  - spinbutton "Embalagem semanal de Arroz": "5"
+  - text: Validade da compra (dias)
+  - spinbutton "Validade de novas compras de Arroz": "30"
+  - paragraph: "Lotes na ordem de entrada, do mais antigo para o mais recente. Validade da compra: dias após a aquisição; use 0 para consumir somente no dia."
+  - text: Lote
+  - textbox "Identificação do lote 1 de Arroz": A2
+  - text: Quantidade (kg)
+  - spinbutton "Quantidade do lote A2 de Arroz": "12"
+  - text: Validade
+  - textbox "Validade do lote A2 de Arroz": 2026-12-03
+  - generic: Vence antes do próximo serviço
+  - button "Remover lote A2 de Arroz": Remover
+  - text: Lote
+  - textbox "Identificação do lote 2 de Arroz": A1
+  - text: Quantidade (kg)
+  - spinbutton "Quantidade do lote A1 de Arroz": "55"
+  - text: Validade
+  - textbox "Validade do lote A1 de Arroz": 2026-12-30
+  - generic: Válido após a semana
+  - button "Remover lote A1 de Arroz": Remover
+  - button "Adicionar lote de Arroz"
+  - button "Remover ingrediente Arroz"
+  - generic "+ Feijão 23 kg · 2 lote(s) 1 lote(s) com alerta":
+    - text: +
+    - strong: Feijão
+    - generic: 23 kg · 2 lote(s)
+    - generic: 1 lote(s) com alerta
+  - generic "+ Abóbora 103 kg · 3 lote(s) 2 lote(s) com alerta":
+    - text: +
+    - strong: Abóbora
+    - generic: 103 kg · 3 lote(s)
+    - generic: 2 lote(s) com alerta
+  - generic "+ Cenoura 30 kg · 2 lote(s) 1 lote(s) com alerta":
+    - text: +
+    - strong: Cenoura
+    - generic: 30 kg · 2 lote(s)
+    - generic: 1 lote(s) com alerta
+  - alert
+  - region "Validades que merecem atenção":
+    - paragraph: ANTES DE COMEÇAR
+    - heading "Validades que merecem atenção" [level=3]
+    - paragraph: 65 kg em lotes que vencem antes do próximo serviço (08/12/2026). 3 kg já vencidos no início, excluídos de ambos os planos.
+    - strong: Arroz · A2 · 12 kg
+    - text: Vence em 03/12/2026
+    - strong: Feijão · F2 · 3 kg
+    - text: Vence em 01/12/2026
+    - strong: Abóbora · B3 · 3 kg
+    - text: Vencido em 29/11/2026
+    - strong: Abóbora · B2 · 40 kg
+    - text: Vence em 02/12/2026
+    - strong: Cenoura · C2 · 10 kg
+    - text: Vence em 02/12/2026
+  - paragraph: PASSO 3 · MESMAS REGRAS, OUTRA ORDEM
+  - heading "Compare antes de decidir." [level=2]
+  - button "Comparar e priorizar validades" [active]
+  - paragraph: "Referência: usar lotes na ordem cadastrada (entrada). Proposta: usar primeiro os que vencem antes. Ambos atendem a mesma demanda, excluem vencidos e compartilham sobras entre os dias."
+  - article:
+    - generic: Perda projetada · referência
+    - strong: 5,68 kg
+    - generic: Ordem de entrada dos lotes
+  - article:
+    - generic: Perda projetada · proposta
+    - strong: 5,68 kg
+    - generic: Prioridade por validade (FEFO)
+  - article:
+    - generic: Diferença de perdas projetadas
+    - strong: 0 kg
+    - generic: Sem diferença de perdas entre as duas ordens neste cenário
+  - generic: Compra na referência
+  - strong: R$ 231,00
+  - generic: Compra na proposta
+  - strong: R$ 231,00
+  - generic: Diferença estimada
+  - strong: R$ 0,00
+  - paragraph: Ambos atendem 1.045 refeições e consomem 229,9 kg. 3 kg já vencidos ficam fora da redução. Diferença de compra = referência menos proposta; valores negativos indicam aumento de compra.
+  - article:
+    - strong: Arroz · lote A2
+    - text: "Separar 12 kg até 03/12/2026. Perda projetada deste lote: 0 kg na referência, 0 kg na proposta."
+  - article:
+    - strong: Feijão · lote F2
+    - text: "Separar 3 kg até 01/12/2026. Perda projetada deste lote: 0 kg na referência, 0 kg na proposta."
+  - article:
+    - strong: Abóbora · lote B2
+    - text: "Separar 34,32 kg até 02/12/2026. Perda projetada deste lote: 5,68 kg na referência, 5,68 kg na proposta. Demanda insuficiente para usar tudo: sinalize o saldo ao responsável antes do vencimento."
+  - article:
+    - strong: Cenoura · lote C2
+    - text: "Separar 10 kg até 02/12/2026. Perda projetada deste lote: 0 kg na referência, 0 kg na proposta."
+  - paragraph: "A comparação não muda assistência, porções, preços, lotes ou embalagens. Já vencidos no início são excluídos de ambos e não entram na redução projetada. Se os lotes já estiverem na melhor ordem, a diferença pode ser zero. Priorizar validade não garante redução de compras em todo cenário. No exemplo de empate, entrada já segue validade e B2 contém 40 kg de abóbora: sobra por falta de demanda antes do vencimento. Trocar a ordem não resolve esse excedente; o responsável precisa revisar as ações propostas."
+  - paragraph: DO ALERTA À REVISÃO RESPONSÁVEL
+  - heading "O que ainda pode se perder?" [level=2]
+  - status: 1 lote(s) com 5,68 kg de perda residual projetada mesmo com FEFO. Revisão humana necessária; nenhuma ação é aplicada automaticamente.
+  - article:
+    - heading "Abóbora · Estoque B2" [level=3]
+    - paragraph:
+      - strong: 5,68 kg residuais projetados
+      - text: · validade 02/12/2026
+    - paragraph:
+      - text: "Último serviço aproveitável:"
+      - strong: 02/12/2026
+    - paragraph: Conferir o saldo físico e avisar o responsável escolar antes da validade para avaliar uma destinação permitida pelas regras locais.
+    - text: Qualquer aproveitamento depende da aprovação do responsável e das condições de conservação. Não usar após a validade; não alterar cardápio ou porções automaticamente.
+  - paragraph: Ações baseadas no saldo realmente projetado pelo motor FEFO, incluindo sobras de compras. Consideram os cinco serviços com demanda e a validade; feriados exigem revisão. Não são ordens de consumo ou doação.
+  - paragraph: PASSO 4 · LEVAR PARA A COZINHA
+  - heading "Plano proposto por dia" [level=2]
+  - button "Exportar comparação CSV"
+  - button "Imprimir este dia"
+  - group "Selecionar dia do plano":
+    - button "ter. 01/12" [pressed]
+    - button "qua. 02/12"
+    - button "qui. 03/12"
+    - button "sex. 04/12"
+    - button "seg. 07/12"
+  - paragraph: "01/12/2026 · 209 refeições estimadas, a confirmar · compras do dia: R$ 0,00 · prioridade por validade"
+  - table:
+    - rowgroup:
+      - row "Ingrediente / preparo Separar dos lotes Comprar hoje Saldo após serviço":
+        - columnheader "Ingrediente / preparo"
+        - columnheader "Separar dos lotes"
+        - columnheader "Comprar hoje"
+        - columnheader "Saldo após serviço"
+    - rowgroup:
+      - 'row "Arroz Preparar 12,54 kg Estoque A2: 12 kg Validade 03/12/2026 Estoque A1: 0,54 kg Validade 30/12/2026 0 kg 0 embalagem(ns) de 5 kg R$ 0,00 54,46 kg"':
+        - cell "Arroz Preparar 12,54 kg":
+          - text: Arroz
+          - generic: Preparar 12,54 kg
+        - 'cell "Estoque A2: 12 kg Validade 03/12/2026 Estoque A1: 0,54 kg Validade 30/12/2026"':
+          - text: Estoque
+          - strong: A2
+          - text: ": 12 kg"
+          - generic: Validade 03/12/2026
+          - text: Estoque
+          - strong: A1
+          - text: ": 0,54 kg"
+          - generic: Validade 30/12/2026
+        - cell "0 kg 0 embalagem(ns) de 5 kg R$ 0,00":
+          - text: 0 kg
+          - generic: 0 embalagem(ns) de 5 kg
+          - generic: R$ 0,00
+        - cell "54,46 kg"
+      - 'row "Feijão Preparar 8,36 kg Estoque F2: 3 kg Validade 01/12/2026 Estoque F1: 5,36 kg Validade 30/12/2026 0 kg 0 embalagem(ns) de 1 kg R$ 0,00 14,64 kg"':
+        - cell "Feijão Preparar 8,36 kg":
+          - text: Feijão
+          - generic: Preparar 8,36 kg
+        - 'cell "Estoque F2: 3 kg Validade 01/12/2026 Estoque F1: 5,36 kg Validade 30/12/2026"':
+          - text: Estoque
+          - strong: F2
+          - text: ": 3 kg"
+          - generic: Validade 01/12/2026
+          - text: Estoque
+          - strong: F1
+          - text: ": 5,36 kg"
+          - generic: Validade 30/12/2026
+        - cell "0 kg 0 embalagem(ns) de 1 kg R$ 0,00":
+          - text: 0 kg
+          - generic: 0 embalagem(ns) de 1 kg
+          - generic: R$ 0,00
+        - cell "14,64 kg"
+      - 'row "Abóbora Preparar 16,72 kg Estoque B2: 16,72 kg Validade 02/12/2026 0 kg 0 embalagem(ns) de 1 kg R$ 0,00 83,28 kg"':
+        - cell "Abóbora Preparar 16,72 kg":
+          - text: Abóbora
+          - generic: Preparar 16,72 kg
+        - 'cell "Estoque B2: 16,72 kg Validade 02/12/2026"':
+          - text: Estoque
+          - strong: B2
+          - text: ": 16,72 kg"
+          - generic: Validade 02/12/2026
+        - cell "0 kg 0 embalagem(ns) de 1 kg R$ 0,00":
+          - text: 0 kg
+          - generic: 0 embalagem(ns) de 1 kg
+          - generic: R$ 0,00
+        - cell "83,28 kg"
+      - 'row "Cenoura Preparar 8,36 kg Estoque C2: 8,36 kg Validade 02/12/2026 0 kg 0 embalagem(ns) de 1 kg R$ 0,00 21,64 kg"':
+        - cell "Cenoura Preparar 8,36 kg":
+          - text: Cenoura
+          - generic: Preparar 8,36 kg
+        - 'cell "Estoque C2: 8,36 kg Validade 02/12/2026"':
+          - text: Estoque
+          - strong: C2
+          - text: ": 8,36 kg"
+          - generic: Validade 02/12/2026
+        - cell "0 kg 0 embalagem(ns) de 1 kg R$ 0,00":
+          - text: 0 kg
+          - generic: 0 embalagem(ns) de 1 kg
+          - generic: R$ 0,00
+        - cell "21,64 kg"
+  - paragraph: As compras chegam no dia da necessidade. A validade das novas compras é uma hipótese editável no inventário. Quantidades são de ingredientes crus; o saldo após serviço ainda pode vencer depois, conforme a data do lote.
+  - generic "Conferir balanço de quantidades dos cinco dias"
+  - strong: Seu plano, sem depender de uma conta.
+  - status: Comparação calculada com os mesmos dados. Revise o plano por dia antes de usar.
+  - button "Salvar semana"
+  - button "Exportar plano JSON"
+  - text: Importar plano JSON
+  - button "Importar plano JSON"
+  - paragraph: POR QUE É DIFERENTE DO PLANO DIÁRIO?
+  - heading "A decisão de hoje muda o estoque de amanhã." [level=2]:
+    - text: A decisão de hoje
+    - text: muda o estoque de amanhã.
+  - paragraph: Somar cinco cálculos isolados pode contar o mesmo lote cinco vezes. Aqui, cada retirada tem origem, data e quantidade. O saldo passa ao dia seguinte uma única vez.
+  - paragraph: Para escolas públicas com recursos limitados, aproveitar alimentos antes da validade pode prevenir perdas e evitar compras desnecessárias. Sem cadastro ou dados pessoais de alunos. O benefício ambiental precisa ser medido em uso real; não estimamos CO₂ nem alegamos validação escolar.
+  - link "Abrir o modo diário preservado":
+    - /url: revisao-1/
+  - article:
+    - generic: "01"
+    - heading "Demanda transparente" [level=3]
+    - paragraph: Média do histórico de cada dia, acrescida da margem e limitada às matrículas. Confirmação manual prevalece. A previsão não é uma garantia; revise feriados, eventos e necessidades alimentares.
+  - article:
+    - generic: "02"
+    - heading "Caducidade antes de conveniência" [level=3]
+    - paragraph: FEFO usa primeiro o que vence antes. A referência FIFO segue a ordem de entrada cadastrada. Nenhum plano usa lotes após a validade; ambos respeitam as mesmas embalagens e preços.
+  - article:
+    - generic: "03"
+    - heading "Uma comparação que dá para auditar" [level=3]
+    - paragraph: CSV com os dois cenários, retiradas por lote e balanço de massa. Sem IA generativa, dados de crianças ou APIs pagas. Valores são simulações, não resultados de um piloto.
+- contentinfo:
+  - generic: Merenda Sem Desperdício · MEGALAB OMEGA
+  - generic: Hack Brasil 2026 · Meio ambiente & economia verde
+  - link "Código, testes e metodologia":
+    - /url: https://github.com/xmjunior/merenda-sem-desperdicio
