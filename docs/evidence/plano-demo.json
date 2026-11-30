@@ -1,0 +1,72 @@
+{
+  "version": 1,
+  "date": "2026-12-01",
+  "students": 240,
+  "buffer": 10,
+  "confirmed": null,
+  "attendance": [
+    182,
+    196,
+    188,
+    204,
+    190
+  ],
+  "items": [
+    {
+      "name": "Arroz",
+      "grams": 60,
+      "price": 6,
+      "pack": 5,
+      "lots": [
+        {
+          "kg": 8,
+          "expiry": "2026-12-15"
+        },
+        {
+          "kg": 2,
+          "expiry": "2026-12-02"
+        }
+      ]
+    },
+    {
+      "name": "Feijão",
+      "grams": 40,
+      "price": 9,
+      "pack": 1,
+      "lots": [
+        {
+          "kg": 4,
+          "expiry": "2026-12-08"
+        }
+      ]
+    },
+    {
+      "name": "Abóbora",
+      "grams": 80,
+      "price": 4,
+      "pack": 1,
+      "lots": [
+        {
+          "kg": 6,
+          "expiry": "2026-12-01"
+        },
+        {
+          "kg": 3,
+          "expiry": "2026-11-29"
+        }
+      ]
+    },
+    {
+      "name": "Cenoura",
+      "grams": 40,
+      "price": 5,
+      "pack": 1,
+      "lots": [
+        {
+          "kg": 3,
+          "expiry": "2026-12-03"
+        }
+      ]
+    }
+  ]
+}
