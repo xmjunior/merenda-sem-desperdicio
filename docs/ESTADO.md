@@ -21,3 +21,7 @@ Registro central de recuperação: xmjunior/megalab-omega-core, branch handoff/h
 - Publicação pública inicialmente recusada pela revisão automática; titular deu autorização específica; operação concluída.
 - Teste HTTP por Python recebeu 403; verificação real no navegador público carregou e executou demo e vídeo sem login. Não interpretar 403 de cliente automatizado como indisponibilidade geral.
 - Sem apresentação nem recibo oficial. Bloqueios restantes: criação do GitHub público e controle do painel autenticado no navegador integrado.
+
+## Repositório concursante criado
+
+Titular confirmou a criação; API GitHub verificou `xmjunior/merenda-sem-desperdicio`, público, não fork, criado em 30/11/2026 às 09:50:15 UTC (06:50:15 BRT), vazio e com permissão de escrita. O bloqueio de criação está resolvido. Upload e verificação pelo executor em andamento; inscrição final ainda não enviada.

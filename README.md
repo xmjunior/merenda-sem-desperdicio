@@ -8,9 +8,9 @@ O produto transforma registros agregados de refeições servidas, presença conf
 
 - Demo: https://merenda-sem-desperdicio-megalab.marioabi2004.chatgpt.site/
 - Vídeo separado (84 segundos, legendas em português, sem login após publicação pública): https://merenda-sem-desperdicio-megalab.marioabi2004.chatgpt.site/video
-- Código concursante: https://github.com/xmjunior/merenda-sem-desperdicio (publicação pendente até confirmação de acesso).
+- Código concursante: https://github.com/xmjunior/merenda-sem-desperdicio.
 
-**Estado de publicação:** consultar `docs/ESTADO.md`. Demo e vídeo publicados e verificados no navegador. Repositório GitHub ainda pendente. Nenhum recebimento pelo concurso confirmado.
+**Estado de publicação:** consultar `docs/ESTADO.md`. Demo e vídeo publicados e verificados no navegador. Repositório GitHub público criado em 30/11/2026, sem fork ou histórico anterior ao evento. Nenhum recebimento pelo concurso confirmado.
 
 ## Demonstração em 60 segundos
 

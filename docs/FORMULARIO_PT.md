@@ -21,7 +21,7 @@ O MVP funciona no navegador sem cadastro, APIs pagas ou dependências de produç
 Meio ambiente & economia verde
 
 ## Repositório público
-PENDENTE: https://github.com/xmjunior/merenda-sem-desperdicio
+https://github.com/xmjunior/merenda-sem-desperdicio
 
 ## Demo funcional
 https://merenda-sem-desperdicio-megalab.marioabi2004.chatgpt.site/
