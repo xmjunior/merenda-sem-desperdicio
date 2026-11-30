@@ -13,7 +13,7 @@ captions=[
 for n,(name,a,b) in enumerate(captions):
  txt=source/f'caption-{n}.txt';txt.write_text(a+'\n'+b)
  target=source/f'clip-{n}.mp4'
- filters=f"scale=1280:820:force_original_aspect_ratio=decrease,pad=1280:960:(ow-iw)/2:0:color=0x163c30,drawtext=fontfile=/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf:textfile={txt}:fontcolor=white:fontsize=25:line_spacing=16:x=(w-text_w)/2:y=854,format=yuv420p"
+ filters=f"scale=1280:820:force_original_aspect_ratio=decrease,pad=1280:960:(ow-iw)/2:0:color=0x163c30,drawtext=expansion=none:fontfile=/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf:textfile={txt}:fontcolor=white:fontsize=25:line_spacing=16:x=(w-text_w)/2:y=854,format=yuv420p"
  subprocess.run(['ffmpeg','-loglevel','error','-y','-loop','1','-i',str(source/name),'-vf',filters,'-t','14','-r','12','-c:v','libx264','-preset','fast','-crf','22',str(target)],check=True)
 (source/'concat.txt').write_text(''.join(f"file '{source/f'clip-{n}.mp4'}'\n" for n in range(6)))
 subprocess.run(['ffmpeg','-loglevel','error','-y','-f','concat','-safe','0','-i',str(source/'concat.txt'),'-c','copy','-movflags','+faststart',str(root/'dist/demonstracao.mp4')],check=True)
