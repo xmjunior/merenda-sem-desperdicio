@@ -24,10 +24,10 @@ Meio ambiente & economia verde
 PENDENTE: https://github.com/xmjunior/merenda-sem-desperdicio
 
 ## Demo funcional
-Publicação em andamento: https://merenda-sem-desperdicio-megalab.marioabi2004.chatgpt.site/
+https://merenda-sem-desperdicio-megalab.marioabi2004.chatgpt.site/
 
 ## Vídeo separado
-Publicação em andamento: https://merenda-sem-desperdicio-megalab.marioabi2004.chatgpt.site/video.html
+https://merenda-sem-desperdicio-megalab.marioabi2004.chatgpt.site/video
 84 segundos. Português. Legendas integradas, sem áudio. Capturas reais da aplicação.
 
 ## Aceite e envio

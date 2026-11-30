@@ -19,3 +19,6 @@ Um valor esperado manual inicial estava incorreto (R$150/R$320); a soma de 30+45
 
 ## Limites
 Navegação pública, reprodução do vídeo hospedado, formulário autenticado e recepção oficial dependem de publicação/acesso e devem ser registrados separadamente. Ainda não se pode afirmar entrega ao concurso. Nenhum piloto em escola foi realizado. Cache offline ainda não foi testado sob desconexão real.
+
+## Validação pública
+Sites versão 1 publicada. Navegador cloud abriu o URL público sem login e recalculou 230 refeições/R$171. Página /video abriu sem login; duração 84, readyState 4, reprodução observada avançando até 12,8671 s, sem erro de mídia. Vídeo completo decodificado localmente por FFmpeg sem erros. Repositório persistente de Sites clonado separadamente; hashes dos arquivos de produção coincidem.

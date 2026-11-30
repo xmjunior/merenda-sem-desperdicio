@@ -1,0 +1,24 @@
+
+> merenda-sem-desperdicio@1.0.0 test
+> node --test tests/*.test.js
+
+✔ cenário demonstrativo: refeições, lotes e embalagens conferidos manualmente (13.557261ms)
+✔ FEFO: lote mais próximo vence primeiro, vencidos nunca são usados (0.307171ms)
+✔ data de vencimento igual ao preparo é utilizável, data anterior não (0.260561ms)
+✔ presença confirmada substitui estimativa e margem (0.278588ms)
+✔ zero presença confirmada implica zero compras e zero preparo (0.261713ms)
+✔ margem nunca ultrapassa matrículas (0.299038ms)
+✔ sem estoque compra necessidade arredondada; estoque abundante zera compra (0.380972ms)
+✔ rejeita importações malformadas, números negativos, infinitos e dias impossíveis (0.864287ms)
+✔ CSV usa separador brasileiro e neutraliza fórmulas (0.965219ms)
+✔ arredondamento não compra embalagem extra por ruído decimal (0.357617ms)
+✔ restaurar plano JSON preserva o resultado (0.550125ms)
+✔ conservação de massa em 100 cenários determinísticos (4.306454ms)
+ℹ tests 12
+ℹ suites 0
+ℹ pass 12
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 121.607226
