@@ -9,3 +9,5 @@ R2: código na rama remota revision2/weekly-planner. Motor e vídeo finalizados;
 NÃO houve reenvio R2. O titular autorizou demo, vídeo e respaldo, mas reservou autorização final da candidatura. Textos em docs/FORMULARIO_PT.md. Próxima ação: verificar publicação e campos oficiais; solicitar autorização somente após gates PASS. Não confundir publicação de recursos com recebimento oficial.
 
 Restauração: recuperar tag hackbrasil-revisao-1 para código e usar a versão Sites anterior salva (versão 2 da plataforma, produto R1). Preservar o repositório público até 15/12 e congelar a entrega no prazo regulamentar.
+
+Fechamento público: R2 publicada e verificada sem login em 30/11/2026. Deploy appgdep_6b0d73e37a208191bdee3b56e19d70fe; commit de produção 65f37045ab8edb5003b6b1b920feb403052b5585. Vídeo contínuo 58,92s reproduzido. 31/31 testes; CSV público e modo diário conferidos. Detalhes em docs/evidence/R2_VALIDACAO.md. Único bloqueio de formulário: navegador acessível está sem sessão Hack Brasil; não reenviado e sem autorização para substituir R1.

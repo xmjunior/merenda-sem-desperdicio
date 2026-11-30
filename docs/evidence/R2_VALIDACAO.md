@@ -9,3 +9,11 @@ Gravação original de aproximadamente 39 segundos e vídeo final de aproximadam
 Os logs observados continham erros da extensão do navegador (chrome-extension), sem erro atribuído à aplicação nesse trecho. A verificação não é auditoria completa de segurança ou acessibilidade.
 
 Publicação e conferência pública: registrar no expediente de fechamento após o deploy. Formulário R2 preparado, sem reenvio autorizado. R1 oficialmente recebida conforme captura do titular; não confundir versão 2 do serviço Sites com revisão 2 do concurso.
+
+## Conferência pública concluída — 30/11, aproximadamente 10:05 BRT
+
+PASS: URL pública abre sem login, título semanal; comparação retorna 1.045 refeições e R$263; aviso de dados fictícios visível; CSV baixado no navegador público. Modo diário preservado abre e exemplo retorna R$149. Vídeo público carrega 58,92 segundos, readyState 4, sem erro; reprodução observada em 16,8981 s com paused=false. Evidências r2-public-*. Não é necessário login para demo ou vídeo.
+
+Deploy Sites succeeded: appgdep_6b0d73e37a208191bdee3b56e19d70fe, versão 3 da plataforma; commit publicado 65f37045ab8edb5003b6b1b920feb403052b5585. Publicação não altera o recibo da candidatura.
+
+BLOQUEADO: painel https://hackbrasil.com/painel/projeto redireciona para /painel/entrar neste navegador. Nenhum código solicitado, consentimento aceito ou formulário alterado. Campos e textos preparados conforme capturas anteriores; valores atuais e limites do formulário autenticado não reconferidos. R1 permanece a única revisão oficialmente recebida. Reenvio R2 depende de autorização final e sessão acessível.
